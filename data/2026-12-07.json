@@ -1,0 +1,52 @@
+{
+  "b003101e2ecc4dc282fa52517a8980cd": {
+    "time": "2026/12/07 00:01:40",
+    "category": "緊急救護",
+    "sub_category": "",
+    "location": "屏東縣萬丹鄉社皮路一段359巷",
+    "units": "萬丹分隊",
+    "current_units": "萬丹分隊",
+    "units_history": [
+      {
+        "units": "萬丹分隊",
+        "timestamp": "2026-12-07T00:03:21.202858"
+      }
+    ],
+    "current_status": "已返隊",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-07T00:03:21.202858"
+      },
+      {
+        "status": "返隊中",
+        "timestamp": "2026-12-07T00:26:00"
+      },
+      {
+        "status": "已返隊",
+        "timestamp": "2026-12-07T00:42:00"
+      }
+    ]
+  },
+  "e3c1db4af392387991baaf66dd1f99fd": {
+    "time": "2026/12/07 01:11:33",
+    "category": "緊急救護",
+    "sub_category": "",
+    "location": "屏東縣南州鄉光華路",
+    "units": "南州分隊",
+    "current_units": "南州分隊",
+    "units_history": [
+      {
+        "units": "南州分隊",
+        "timestamp": "2026-12-07T01:13:20.660265"
+      }
+    ],
+    "current_status": "已出動",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-07T01:13:20.660265"
+      }
+    ]
+  }
+}
