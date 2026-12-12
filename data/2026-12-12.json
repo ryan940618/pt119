@@ -1099,7 +1099,7 @@
         "timestamp": "2026-12-12T23:43:00"
       }
     ],
-    "current_status": "返隊中",
+    "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
@@ -1116,6 +1116,10 @@
       {
         "status": "返隊中",
         "timestamp": "2026-12-12T23:55:00"
+      },
+      {
+        "status": "已返隊",
+        "timestamp": "2026-12-13T01:06:00"
       }
     ]
   },
