@@ -214,6 +214,17 @@
             font-weight: bold;
             color: var(--secondary);
         }
+		
+		.emergency {
+            background-color: #8E0000;
+            color: #FFFFFF;
+            padding: 12px 16px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            font-size: 1em;
+            font-weight: bold;
+            box-shadow: 0 2px 6px rgba(211, 47, 47, 0.25);
+        }
 
         @media screen and (max-width: 768px) {
             .controls {
@@ -284,6 +295,10 @@
 
 <div class="container">
     <h1>屏東縣消防局報案紀錄追蹤</h1>
+	
+	<div class="emergency">
+        敬告：屏縣資料上游異常，於12/10 17:55左右之後離線, 故在那之後無資料為正常。<br>(若有新資料出現代表已恢復，忽略即可)
+    </div>
 
     <div class="disclaimer">
         此處僅做資訊紀錄，不一定準確，請以官方來源為主。資料來源：<a href="https://ptloc119.ptfire.gov.tw/DTS/caselist/html" target="_blank">屏東縣政府消防局即時案件連結</a>
