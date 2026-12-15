@@ -2695,11 +2695,36 @@
         "timestamp": "2026-12-14T17:31:22.717479"
       }
     ],
-    "current_status": "已出動",
+    "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
         "timestamp": "2026-12-14T17:31:22.717479"
+      },
+      {
+        "status": "已返隊",
+        "timestamp": "2026-12-15T11:45:00"
+      }
+    ]
+  },
+  "81ef49fa0e2e6eb931e5a8ba67e57b1c": {
+    "time": "2026/12/14 23:46:47",
+    "category": "火災",
+    "sub_category": "",
+    "location": "屏東縣鹽埔鄉光華路",
+    "units": "瑪家分隊,鹽埔分隊",
+    "current_units": "瑪家分隊,鹽埔分隊",
+    "units_history": [
+      {
+        "units": "瑪家分隊,鹽埔分隊",
+        "timestamp": "2026-12-15T11:45:24.658099"
+      }
+    ],
+    "current_status": "已返隊",
+    "status_history": [
+      {
+        "status": "已返隊",
+        "timestamp": "2026-12-15T11:45:24.658099"
       }
     ]
   }
