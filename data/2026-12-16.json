@@ -5034,11 +5034,19 @@
         "timestamp": "2026-12-16T23:28:20.306459"
       }
     ],
-    "current_status": "已出動",
+    "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
         "timestamp": "2026-12-16T23:28:20.306459"
+      },
+      {
+        "status": "返隊中",
+        "timestamp": "2026-12-16T23:53:00"
+      },
+      {
+        "status": "已返隊",
+        "timestamp": "2026-12-16T23:55:00"
       }
     ]
   },
@@ -5055,11 +5063,77 @@
         "timestamp": "2026-12-16T23:44:20.690382"
       }
     ],
-    "current_status": "已出動",
+    "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
         "timestamp": "2026-12-16T23:44:20.690382"
+      },
+      {
+        "status": "已返隊",
+        "timestamp": "2026-12-17T00:11:00"
+      }
+    ]
+  },
+  "794793543e7afe1d420a6d210cfc00b5": {
+    "time": "2026/12/16 23:52:19",
+    "category": "緊急救護",
+    "sub_category": "",
+    "location": "屏東縣萬巒鄉新安路",
+    "units": "萬巒分隊",
+    "current_units": "萬巒分隊",
+    "units_history": [
+      {
+        "units": "萬巒分隊",
+        "timestamp": "2026-12-16T23:53:21.362921"
+      }
+    ],
+    "current_status": "已返隊",
+    "status_history": [
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-16T23:53:21.362921"
+      },
+      {
+        "status": "返隊中",
+        "timestamp": "2026-12-17T00:44:00"
+      },
+      {
+        "status": "已返隊",
+        "timestamp": "2026-12-17T01:08:00"
+      }
+    ]
+  },
+  "062c917774a39ba513f68100e59906ba": {
+    "time": "2026/12/16 23:58:32",
+    "category": "緊急救護",
+    "sub_category": "",
+    "location": "屏東縣車城鄉中山路24巷",
+    "units": "車城分隊",
+    "current_units": "車城分隊",
+    "units_history": [
+      {
+        "units": "車城分隊",
+        "timestamp": "2026-12-16T23:59:24.062557"
+      }
+    ],
+    "current_status": "已返隊",
+    "status_history": [
+      {
+        "status": "已派遣",
+        "timestamp": "2026-12-16T23:59:24.062557"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-17T00:00:00"
+      },
+      {
+        "status": "返隊中",
+        "timestamp": "2026-12-17T00:28:00"
+      },
+      {
+        "status": "已返隊",
+        "timestamp": "2026-12-17T00:39:00"
       }
     ]
   }
