@@ -245,10 +245,11 @@
             height: 10px;
             border-radius: 50%;
             background: var(--status-color);
+			font-weight: bold;
         }
-        .crawler-status.ok { --status-color: #2A9D8F; }
-        .crawler-status.warn { --status-color: #E9A100; }
-        .crawler-status.error { --status-color: #E63946; font-weight: bold; }
+        .crawler-status.ok { --status-color: #3ACC35; }
+        .crawler-status.warn { --status-color: #EDD04C; }
+        .crawler-status.error { --status-color: #F54025; }
 
         @media screen and (max-width: 768px) {
             .controls {
@@ -335,7 +336,7 @@
 	<a href="http://s05.flagcounter.com/more/DBp"><img src="https://s05.flagcounter.com/count/DBp/bg_FFF3CD/txt_856404/border_FFF3CD/columns_2/maxflags_10/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Free counters!" border="0"></a>
 	</div>
 
-    <div id="crawlerStatus" class="crawler-status" role="status">爬蟲狀態讀取中...</div>
+    <div id="crawlerStatus" class="crawler-status" role="status">正在取得爬蟲狀態...</div>
 
      <div class="controls">
         <label for="datePicker" class="query-label">以日期查詢：</label>
@@ -419,9 +420,9 @@
         renderTable(data, `目前顯示區間：${dateStr}`);
     }
 
-    // ====== 爬蟲狀態 indicator ======
-    const WARN_MINUTES = 10;   // 超過幾分鐘沒有成功就顯示黃燈
-    const ERROR_MINUTES = 20;  // 超過幾分鐘沒有成功就顯示紅燈
+    
+    const WARN_MINUTES = 5;
+    const ERROR_MINUTES = 20;
     let crawlerStatus = null;
 
     function formatAge(minutes) {
@@ -437,7 +438,7 @@
 
         if (!crawlerStatus) {
             box.className = 'crawler-status';
-            box.innerText = '無法讀取爬蟲狀態';
+            box.innerText = '無法取得爬蟲狀態';
             return;
         }
 
@@ -447,15 +448,15 @@
             ? `上次成功取得資料：${formatAge(successAge)}（${new Date(crawlerStatus.last_success).toLocaleString('zh-TW', {
                 timeZone: 'Asia/Taipei', hour12: false, month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit'
             })}）`
-            : '尚無成功紀錄';
+            : '無成功紀錄';
 
         if (successAge <= WARN_MINUTES) {
             box.className = 'crawler-status ok';
-            box.innerText = `爬蟲運作正常，${lastText}`;
+            box.innerText = `爬蟲狀況正常，${lastText}`;
             return;
         }
-        // 爬蟲仍有在嘗試 → 目標網站的問題；連嘗試都沒有 → 爬蟲本身的問題
-        const reason = attemptAge <= WARN_MINUTES ? '資料來源網站無法連線或異常' : '爬蟲可能已停止運作';
+        
+        const reason = attemptAge <= WARN_MINUTES ? '資料上游異常' : '爬蟲異常';
         box.className = 'crawler-status ' + (successAge > ERROR_MINUTES ? 'error' : 'warn');
         box.innerText = `${reason}，${lastText}`;
     }
@@ -466,7 +467,7 @@
             if (!response.ok) throw new Error(response.status);
             crawlerStatus = await response.json();
         } catch (error) {
-            console.warn('無法讀取爬蟲狀態', error);  // 保留上次讀到的內容，時間仍會繼續累加
+            console.warn('無法取得爬蟲狀態', error);
         }
         renderCrawlerStatus();
     }
@@ -485,13 +486,12 @@
 
         document.getElementById('statusMessage').innerText = `${statusText} (共 ${events.length} 筆)`;
 
-        // 依照時間新到舊排序
         events.sort((a, b) => new Date(b.time) - new Date(a.time));
 
         events.forEach(event => {
             const tr = document.createElement('tr');
 
-            // 1. 產生【狀態】歷史時間軸 HTML
+            // 狀態時間軸
             const statusHistoryHtml = (event.status_history || []).map(hist => {
                 const dateObj = new Date(hist.timestamp);
                 const timeStr = dateObj.toLocaleTimeString('zh-TW', { 
@@ -505,8 +505,8 @@
                         </li>`;
             }).join('');
 
-            // 2. 產生【派遣分隊】歷史時間軸 HTML
-            let unitsHtml = event.units; // 預設降級方案 (萬一舊資料沒轉到)
+            // 派遣分隊時間軸
+            let unitsHtml = event.units;
             if (event.units_history && event.units_history.length > 0) {
                 unitsHtml = '<ul class="history-list">' + event.units_history.map(hist => {
                     const dateObj = new Date(hist.timestamp);
@@ -515,7 +515,7 @@
                         hour: '2-digit', 
                         minute: '2-digit' 
                     });
-                    // 如果分隊字串為空，顯示 "無" 或 "尚未派遣"
+                    
                     const displayUnits = hist.units ? hist.units : '<span style="color:#999;">(無)</span>';
                     return `<li class="history-item">
                                 <span class="time-badge" style="background: #E63946;">${timeStr}</span> 
@@ -524,7 +524,7 @@
                 }).join('') + '</ul>';
             }
 
-            // 3. 產生【發生地點】歷史時間軸 HTML
+            // 發生地點時間軸
             let locationHtml = event.location;
             if (event.location_history && event.location_history.length > 0) {
                 locationHtml = '<ul class="history-list">' + event.location_history.map(hist => {
