@@ -9,26 +9,32 @@
     "units_history": [
       {
         "units": "高樹分隊",
-        "timestamp": "2026-12-13T00:11:21.240668"
+        "timestamp": "2026-12-13T00:11"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T00:11:21.240668"
+        "timestamp": "2026-12-13T00:11"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T00:12:00"
+        "timestamp": "2026-12-13T00:12"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T01:10:00"
+        "timestamp": "2026-12-13T01:10"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T01:35:00"
+        "timestamp": "2026-12-13T01:35"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣三地門鄉高山巷",
+        "timestamp": "2026-12-13T00:11"
       }
     ]
   },
@@ -42,22 +48,28 @@
     "units_history": [
       {
         "units": "公館分隊",
-        "timestamp": "2026-12-13T00:19:21.310353"
+        "timestamp": "2026-12-13T00:19"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T00:19:21.310353"
+        "timestamp": "2026-12-13T00:19"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T00:58:00"
+        "timestamp": "2026-12-13T00:58"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T01:07:00"
+        "timestamp": "2026-12-13T01:07"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市清寧街",
+        "timestamp": "2026-12-13T00:19"
       }
     ]
   },
@@ -71,22 +83,28 @@
     "units_history": [
       {
         "units": "墾丁分隊",
-        "timestamp": "2026-12-13T00:45:20.609902"
+        "timestamp": "2026-12-13T00:45"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T00:45:20.609902"
+        "timestamp": "2026-12-13T00:45"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T01:13:00"
+        "timestamp": "2026-12-13T01:13"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T01:17:00"
+        "timestamp": "2026-12-13T01:17"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣恆春鎮墾丁路",
+        "timestamp": "2026-12-13T00:45"
       }
     ]
   },
@@ -100,38 +118,44 @@
     "units_history": [
       {
         "units": "佳冬分隊",
-        "timestamp": "2026-12-13T00:55:20.613904"
+        "timestamp": "2026-12-13T00:55"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T00:55:20.613904"
+        "timestamp": "2026-12-13T00:55"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T00:56:00"
+        "timestamp": "2026-12-13T00:56"
       },
       {
         "status": "已到達",
-        "timestamp": "2026-12-13T01:09:00"
+        "timestamp": "2026-12-13T01:09"
       },
       {
         "status": "已離院",
-        "timestamp": "2026-12-13T01:16:00"
+        "timestamp": "2026-12-13T01:16"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T01:32:00"
+        "timestamp": "2026-12-13T01:32"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T01:55:00"
+        "timestamp": "2026-12-13T01:55"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T02:13:00"
+        "timestamp": "2026-12-13T02:13"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣枋寮鄉工業八街",
+        "timestamp": "2026-12-13T00:55"
       }
     ]
   },
@@ -145,22 +169,28 @@
     "units_history": [
       {
         "units": "鹽埔分隊",
-        "timestamp": "2026-12-13T01:06:20.659678"
+        "timestamp": "2026-12-13T01:06"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T01:06:20.659678"
+        "timestamp": "2026-12-13T01:06"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T01:53:00"
+        "timestamp": "2026-12-13T01:53"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T02:16:00"
+        "timestamp": "2026-12-13T02:16"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣高樹鄉建設巷",
+        "timestamp": "2026-12-13T01:06"
       }
     ]
   },
@@ -174,22 +204,28 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T01:22:20.874649"
+        "timestamp": "2026-12-13T01:22"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T01:22:20.874649"
+        "timestamp": "2026-12-13T01:22"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T02:02:00"
+        "timestamp": "2026-12-13T02:02"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T02:06:00"
+        "timestamp": "2026-12-13T02:06"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市古松西巷",
+        "timestamp": "2026-12-13T01:22"
       }
     ]
   },
@@ -203,22 +239,28 @@
     "units_history": [
       {
         "units": "高級救護隊",
-        "timestamp": "2026-12-13T01:35:21.011937"
+        "timestamp": "2026-12-13T01:35"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T01:35:21.011937"
+        "timestamp": "2026-12-13T01:35"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T02:03:00"
+        "timestamp": "2026-12-13T02:03"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T02:10:00"
+        "timestamp": "2026-12-13T02:10"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市自由路",
+        "timestamp": "2026-12-13T01:35"
       }
     ]
   },
@@ -232,34 +274,40 @@
     "units_history": [
       {
         "units": "潮州分隊",
-        "timestamp": "2026-12-13T01:51:21.164122"
+        "timestamp": "2026-12-13T01:51"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T01:51:21.164122"
+        "timestamp": "2026-12-13T01:51"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T01:52:00"
+        "timestamp": "2026-12-13T01:52"
       },
       {
         "status": "已到達",
-        "timestamp": "2026-12-13T01:57:00"
+        "timestamp": "2026-12-13T01:57"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T01:58:00"
+        "timestamp": "2026-12-13T01:58"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T02:11:00"
+        "timestamp": "2026-12-13T02:11"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T02:12:00"
+        "timestamp": "2026-12-13T02:12"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣潮州鎮和平路",
+        "timestamp": "2026-12-13T01:51"
       }
     ]
   },
@@ -273,30 +321,36 @@
     "units_history": [
       {
         "units": "萬巒分隊",
-        "timestamp": "2026-12-13T02:00:21.119416"
+        "timestamp": "2026-12-13T02:00"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T02:00:21.119416"
+        "timestamp": "2026-12-13T02:00"
       },
       {
         "status": "",
-        "timestamp": "2026-12-13T02:01:00"
+        "timestamp": "2026-12-13T02:01"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T02:02:00"
+        "timestamp": "2026-12-13T02:02"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T03:00:00"
+        "timestamp": "2026-12-13T03:00"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T03:08:00"
+        "timestamp": "2026-12-13T03:08"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣萬巒鄉西盛路",
+        "timestamp": "2026-12-13T02:00"
       }
     ]
   },
@@ -310,18 +364,24 @@
     "units_history": [
       {
         "units": "龍泉分隊",
-        "timestamp": "2026-12-13T02:02:21.294070"
+        "timestamp": "2026-12-13T02:02"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T02:02:21.294070"
+        "timestamp": "2026-12-13T02:02"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T02:19:00"
+        "timestamp": "2026-12-13T02:19"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉黎東路",
+        "timestamp": "2026-12-13T02:02"
       }
     ]
   },
@@ -335,22 +395,28 @@
     "units_history": [
       {
         "units": "高樹分隊",
-        "timestamp": "2026-12-13T02:08:21.313714"
+        "timestamp": "2026-12-13T02:08"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T02:08:21.313714"
+        "timestamp": "2026-12-13T02:08"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T02:39:00"
+        "timestamp": "2026-12-13T02:39"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T03:01:00"
+        "timestamp": "2026-12-13T03:01"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣高樹鄉源興路",
+        "timestamp": "2026-12-13T02:08"
       }
     ]
   },
@@ -364,22 +430,28 @@
     "units_history": [
       {
         "units": "枋寮分隊",
-        "timestamp": "2026-12-13T02:21:21.283952"
+        "timestamp": "2026-12-13T02:21"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T02:21:21.283952"
+        "timestamp": "2026-12-13T02:21"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T02:50:00"
+        "timestamp": "2026-12-13T02:50"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T02:53:00"
+        "timestamp": "2026-12-13T02:53"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣枋寮鄉金山路125巷",
+        "timestamp": "2026-12-13T02:21"
       }
     ]
   },
@@ -393,22 +465,28 @@
     "units_history": [
       {
         "units": "車城分隊",
-        "timestamp": "2026-12-13T02:31:20.441395"
+        "timestamp": "2026-12-13T02:31"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T02:31:20.441395"
+        "timestamp": "2026-12-13T02:31"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T03:13:00"
+        "timestamp": "2026-12-13T03:13"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T03:28:00"
+        "timestamp": "2026-12-13T03:28"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣車城鄉熊家豬腳旁產業道路",
+        "timestamp": "2026-12-13T02:31"
       }
     ]
   },
@@ -422,34 +500,40 @@
     "units_history": [
       {
         "units": "長治分隊",
-        "timestamp": "2026-12-13T02:49:20.633486"
+        "timestamp": "2026-12-13T02:49"
       },
       {
         "units": "龍泉分隊",
-        "timestamp": "2026-12-13T02:50:00"
+        "timestamp": "2026-12-13T02:50"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T02:49:20.633486"
+        "timestamp": "2026-12-13T02:49"
       },
       {
         "status": "已離院",
-        "timestamp": "2026-12-13T02:50:00"
+        "timestamp": "2026-12-13T02:50"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T02:51:00"
+        "timestamp": "2026-12-13T02:51"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T03:21:00"
+        "timestamp": "2026-12-13T03:21"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T03:23:00"
+        "timestamp": "2026-12-13T03:23"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣長治鄉信義路",
+        "timestamp": "2026-12-13T02:49"
       }
     ]
   },
@@ -463,22 +547,28 @@
     "units_history": [
       {
         "units": "東港分隊",
-        "timestamp": "2026-12-13T03:13:20.827802"
+        "timestamp": "2026-12-13T03:13"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T03:13:20.827802"
+        "timestamp": "2026-12-13T03:13"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T03:47:00"
+        "timestamp": "2026-12-13T03:47"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T03:48:00"
+        "timestamp": "2026-12-13T03:48"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣東港鎮新生一路",
+        "timestamp": "2026-12-13T03:13"
       }
     ]
   },
@@ -492,22 +582,28 @@
     "units_history": [
       {
         "units": "長治分隊",
-        "timestamp": "2026-12-13T03:27:20.958959"
+        "timestamp": "2026-12-13T03:27"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T03:27:20.958959"
+        "timestamp": "2026-12-13T03:27"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T03:30:00"
+        "timestamp": "2026-12-13T03:30"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T03:39:00"
+        "timestamp": "2026-12-13T03:39"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣長治鄉長治交流道[屏東縣長治鄉中興路",
+        "timestamp": "2026-12-13T03:27"
       }
     ]
   },
@@ -521,26 +617,32 @@
     "units_history": [
       {
         "units": "恆春分隊",
-        "timestamp": "2026-12-13T03:32:20.837189"
+        "timestamp": "2026-12-13T03:32"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T03:32:20.837189"
+        "timestamp": "2026-12-13T03:32"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T03:33:00"
+        "timestamp": "2026-12-13T03:33"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T04:00:00"
+        "timestamp": "2026-12-13T04:00"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T04:02:00"
+        "timestamp": "2026-12-13T04:02"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣恆春鎮恆南路39巷",
+        "timestamp": "2026-12-13T03:32"
       }
     ]
   },
@@ -554,26 +656,32 @@
     "units_history": [
       {
         "units": "屏東分隊,高級救護隊",
-        "timestamp": "2026-12-13T03:46:21.059968"
+        "timestamp": "2026-12-13T03:46"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T03:46:21.059968"
+        "timestamp": "2026-12-13T03:46"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T03:48:00"
+        "timestamp": "2026-12-13T03:48"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T04:05:00"
+        "timestamp": "2026-12-13T04:05"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T04:29:00"
+        "timestamp": "2026-12-13T04:29"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市瀋陽街8巷",
+        "timestamp": "2026-12-13T03:46"
       }
     ]
   },
@@ -587,26 +695,32 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T04:18:21.225488"
+        "timestamp": "2026-12-13T04:18"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T04:18:21.225488"
+        "timestamp": "2026-12-13T04:18"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T04:19:00"
+        "timestamp": "2026-12-13T04:19"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T04:51:00"
+        "timestamp": "2026-12-13T04:51"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T04:55:00"
+        "timestamp": "2026-12-13T04:55"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市中正路688巷",
+        "timestamp": "2026-12-13T04:18"
       }
     ]
   },
@@ -620,26 +734,32 @@
     "units_history": [
       {
         "units": "萬丹分隊",
-        "timestamp": "2026-12-13T05:13:20.550522"
+        "timestamp": "2026-12-13T05:13"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T05:13:20.550522"
+        "timestamp": "2026-12-13T05:13"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T05:14:00"
+        "timestamp": "2026-12-13T05:14"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T05:48:00"
+        "timestamp": "2026-12-13T05:48"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T05:53:00"
+        "timestamp": "2026-12-13T05:53"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣萬丹鄉惠崙路969巷",
+        "timestamp": "2026-12-13T05:13"
       }
     ]
   },
@@ -653,22 +773,28 @@
     "units_history": [
       {
         "units": "潮州分隊",
-        "timestamp": "2026-12-13T06:01:21.005662"
+        "timestamp": "2026-12-13T06:01"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T06:01:21.005662"
+        "timestamp": "2026-12-13T06:01"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T07:06:00"
+        "timestamp": "2026-12-13T07:06"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T07:40:00"
+        "timestamp": "2026-12-13T07:40"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣潮州鎮光春路",
+        "timestamp": "2026-12-13T06:01"
       }
     ]
   },
@@ -682,26 +808,32 @@
     "units_history": [
       {
         "units": "萬丹分隊",
-        "timestamp": "2026-12-13T06:35:21.107129"
+        "timestamp": "2026-12-13T06:35"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T06:35:21.107129"
+        "timestamp": "2026-12-13T06:35"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T06:36:00"
+        "timestamp": "2026-12-13T06:36"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T07:27:00"
+        "timestamp": "2026-12-13T07:27"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T07:36:00"
+        "timestamp": "2026-12-13T07:36"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣萬丹鄉水哮路",
+        "timestamp": "2026-12-13T06:35"
       }
     ]
   },
@@ -715,22 +847,28 @@
     "units_history": [
       {
         "units": "春日分隊",
-        "timestamp": "2026-12-13T06:49:21.298213"
+        "timestamp": "2026-12-13T06:49"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T06:49:21.298213"
+        "timestamp": "2026-12-13T06:49"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T07:55:00"
+        "timestamp": "2026-12-13T07:55"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T07:56:00"
+        "timestamp": "2026-12-13T07:56"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣春日鄉自強一路",
+        "timestamp": "2026-12-13T06:49"
       }
     ]
   },
@@ -744,18 +882,24 @@
     "units_history": [
       {
         "units": "恆春分隊",
-        "timestamp": "2026-12-13T06:54:21.357577"
+        "timestamp": "2026-12-13T06:54"
       }
     ],
     "current_status": "已出動",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T06:54:21.357577"
+        "timestamp": "2026-12-13T06:54"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T06:55:00"
+        "timestamp": "2026-12-13T06:55"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣恆春鎮鹿境梅花鹿生態園區[屏東縣恆春鎮恆公路",
+        "timestamp": "2026-12-13T06:54"
       }
     ]
   },
@@ -769,22 +913,28 @@
     "units_history": [
       {
         "units": "公館分隊,屏東分隊",
-        "timestamp": "2026-12-13T07:42:20.752182"
+        "timestamp": "2026-12-13T07:42"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T07:42:20.752182"
+        "timestamp": "2026-12-13T07:42"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T07:57:00"
+        "timestamp": "2026-12-13T07:57"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T08:05:00"
+        "timestamp": "2026-12-13T08:05"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市自立路",
+        "timestamp": "2026-12-13T07:42"
       }
     ]
   },
@@ -798,22 +948,28 @@
     "units_history": [
       {
         "units": "九如分隊",
-        "timestamp": "2026-12-13T07:55:20.812363"
+        "timestamp": "2026-12-13T07:55"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T07:55:20.812363"
+        "timestamp": "2026-12-13T07:55"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T08:10:00"
+        "timestamp": "2026-12-13T08:10"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T08:20:00"
+        "timestamp": "2026-12-13T08:20"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣九如鄉河堤//城夆預拌混凝場旁進入約1公里",
+        "timestamp": "2026-12-13T07:55"
       }
     ]
   },
@@ -827,22 +983,28 @@
     "units_history": [
       {
         "units": "潮州分隊",
-        "timestamp": "2026-12-13T07:57:20.786691"
+        "timestamp": "2026-12-13T07:57"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T07:57:20.786691"
+        "timestamp": "2026-12-13T07:57"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T08:25:00"
+        "timestamp": "2026-12-13T08:25"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T08:29:00"
+        "timestamp": "2026-12-13T08:29"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣潮州鎮大同路",
+        "timestamp": "2026-12-13T07:57"
       }
     ]
   },
@@ -856,22 +1018,28 @@
     "units_history": [
       {
         "units": "墾丁分隊",
-        "timestamp": "2026-12-13T07:58:20.852161"
+        "timestamp": "2026-12-13T07:58"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T07:58:20.852161"
+        "timestamp": "2026-12-13T07:58"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T08:37:00"
+        "timestamp": "2026-12-13T08:37"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T08:52:00"
+        "timestamp": "2026-12-13T08:52"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣恆春鎮船帆路",
+        "timestamp": "2026-12-13T07:58"
       }
     ]
   },
@@ -885,26 +1053,32 @@
     "units_history": [
       {
         "units": "長治分隊",
-        "timestamp": "2026-12-13T08:05:21.039659"
+        "timestamp": "2026-12-13T08:05"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T08:05:21.039659"
+        "timestamp": "2026-12-13T08:05"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T08:06:00"
+        "timestamp": "2026-12-13T08:06"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T08:42:00"
+        "timestamp": "2026-12-13T08:42"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T08:50:00"
+        "timestamp": "2026-12-13T08:50"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣長治鄉潭頭村進納骨塔轉彎處",
+        "timestamp": "2026-12-13T08:05"
       }
     ]
   },
@@ -918,26 +1092,32 @@
     "units_history": [
       {
         "units": "內埔分隊",
-        "timestamp": "2026-12-13T08:06:20.936687"
+        "timestamp": "2026-12-13T08:06"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T08:06:20.936687"
+        "timestamp": "2026-12-13T08:06"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T08:07:00"
+        "timestamp": "2026-12-13T08:07"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T08:53:00"
+        "timestamp": "2026-12-13T08:53"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T09:12:00"
+        "timestamp": "2026-12-13T09:12"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉里南路",
+        "timestamp": "2026-12-13T08:06"
       }
     ]
   },
@@ -951,18 +1131,24 @@
     "units_history": [
       {
         "units": "麟洛分隊",
-        "timestamp": "2026-12-13T08:08:21.006352"
+        "timestamp": "2026-12-13T08:08"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T08:08:21.006352"
+        "timestamp": "2026-12-13T08:08"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T08:18:00"
+        "timestamp": "2026-12-13T08:18"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣麟洛鄉憶親園",
+        "timestamp": "2026-12-13T08:08"
       }
     ]
   },
@@ -976,18 +1162,24 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T08:08:21.006352"
+        "timestamp": "2026-12-13T08:08"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T08:08:21.006352"
+        "timestamp": "2026-12-13T08:08"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T08:22:00"
+        "timestamp": "2026-12-13T08:22"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市民生路",
+        "timestamp": "2026-12-13T08:08"
       }
     ]
   },
@@ -1001,22 +1193,28 @@
     "units_history": [
       {
         "units": "竹田分隊",
-        "timestamp": "2026-12-13T08:20:20.790664"
+        "timestamp": "2026-12-13T08:20"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T08:20:20.790664"
+        "timestamp": "2026-12-13T08:20"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T08:57:00"
+        "timestamp": "2026-12-13T08:57"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T09:19:00"
+        "timestamp": "2026-12-13T09:19"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉內田村光明路",
+        "timestamp": "2026-12-13T08:20"
       }
     ]
   },
@@ -1030,22 +1228,28 @@
     "units_history": [
       {
         "units": "屏東分隊,高級救護隊",
-        "timestamp": "2026-12-13T08:22:20.682122"
+        "timestamp": "2026-12-13T08:22"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T08:22:20.682122"
+        "timestamp": "2026-12-13T08:22"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T08:29:00"
+        "timestamp": "2026-12-13T08:29"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T08:59:00"
+        "timestamp": "2026-12-13T08:59"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市昆明街83巷",
+        "timestamp": "2026-12-13T08:22"
       }
     ]
   },
@@ -1059,22 +1263,28 @@
     "units_history": [
       {
         "units": "新園分隊",
-        "timestamp": "2026-12-13T08:39:20.859854"
+        "timestamp": "2026-12-13T08:39"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T08:39:20.859854"
+        "timestamp": "2026-12-13T08:39"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T09:24:00"
+        "timestamp": "2026-12-13T09:24"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T09:40:00"
+        "timestamp": "2026-12-13T09:40"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣新園鄉仙吉路",
+        "timestamp": "2026-12-13T08:39"
       }
     ]
   },
@@ -1088,30 +1298,36 @@
     "units_history": [
       {
         "units": "枋山分隊",
-        "timestamp": "2026-12-13T08:52:21.020520"
+        "timestamp": "2026-12-13T08:52"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T08:52:21.020520"
+        "timestamp": "2026-12-13T08:52"
       },
       {
         "status": "已到達",
-        "timestamp": "2026-12-13T08:58:00"
+        "timestamp": "2026-12-13T08:58"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T09:08:00"
+        "timestamp": "2026-12-13T09:08"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T09:30:00"
+        "timestamp": "2026-12-13T09:30"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T09:58:00"
+        "timestamp": "2026-12-13T09:58"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣枋山鄉下坪80號",
+        "timestamp": "2026-12-13T08:52"
       }
     ]
   },
@@ -1125,14 +1341,20 @@
     "units_history": [
       {
         "units": "",
-        "timestamp": "2026-12-13T09:04:21.065528"
+        "timestamp": "2026-12-13T09:04"
       }
     ],
     "current_status": "已受理",
     "status_history": [
       {
         "status": "已受理",
-        "timestamp": "2026-12-13T09:04:21.065528"
+        "timestamp": "2026-12-13T09:04"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣竹田鄉豐明路",
+        "timestamp": "2026-12-13T09:04"
       }
     ]
   },
@@ -1146,34 +1368,40 @@
     "units_history": [
       {
         "units": "公館分隊",
-        "timestamp": "2026-12-13T09:05:21.889556"
+        "timestamp": "2026-12-13T09:05"
       },
       {
         "units": "公館分隊,屏東分隊",
-        "timestamp": "2026-12-13T09:10:00"
+        "timestamp": "2026-12-13T09:10"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T09:05:21.889556"
+        "timestamp": "2026-12-13T09:05"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T09:10:00"
+        "timestamp": "2026-12-13T09:10"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T09:11:00"
+        "timestamp": "2026-12-13T09:11"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T09:29:00"
+        "timestamp": "2026-12-13T09:29"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T09:45:00"
+        "timestamp": "2026-12-13T09:45"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市建興路",
+        "timestamp": "2026-12-13T09:05"
       }
     ]
   },
@@ -1187,22 +1415,28 @@
     "units_history": [
       {
         "units": "公館分隊",
-        "timestamp": "2026-12-13T09:10:21.194781"
+        "timestamp": "2026-12-13T09:10"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T09:10:21.194781"
+        "timestamp": "2026-12-13T09:10"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T09:37:00"
+        "timestamp": "2026-12-13T09:37"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T09:47:00"
+        "timestamp": "2026-12-13T09:47"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市大湖路",
+        "timestamp": "2026-12-13T09:10"
       }
     ]
   },
@@ -1216,18 +1450,24 @@
     "units_history": [
       {
         "units": "恆春分隊",
-        "timestamp": "2026-12-13T09:11:21.168964"
+        "timestamp": "2026-12-13T09:11"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T09:11:21.168964"
+        "timestamp": "2026-12-13T09:11"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T09:33:00"
+        "timestamp": "2026-12-13T09:33"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣恆春鎮中正路",
+        "timestamp": "2026-12-13T09:11"
       }
     ]
   },
@@ -1241,22 +1481,28 @@
     "units_history": [
       {
         "units": "萬丹分隊",
-        "timestamp": "2026-12-13T09:15:21.231420"
+        "timestamp": "2026-12-13T09:15"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T09:15:21.231420"
+        "timestamp": "2026-12-13T09:15"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T09:51:00"
+        "timestamp": "2026-12-13T09:51"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T10:12:00"
+        "timestamp": "2026-12-13T10:12"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣新園鄉四環路",
+        "timestamp": "2026-12-13T09:15"
       }
     ]
   },
@@ -1270,43 +1516,28 @@
     "units_history": [
       {
         "units": "麟洛分隊",
-        "timestamp": "2026-12-13T09:23:21.239969"
+        "timestamp": "2026-12-13T09:23"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T09:23:21.239969"
+        "timestamp": "2026-12-13T09:23"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T09:51:00"
+        "timestamp": "2026-12-13T09:51"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T10:02:00"
-      }
-    ]
-  },
-  "91b6cc7805310d7cd61326f0067b18c3": {
-    "time": "2026/12/13 09:26:13",
-    "category": "緊急救護",
-    "sub_category": "",
-    "location": "屏東縣東港鎮大鵬灣/大鵬橋",
-    "units": "東港分隊",
-    "current_units": "東港分隊",
-    "units_history": [
-      {
-        "units": "東港分隊",
-        "timestamp": "2026-12-13T09:27:20.260777"
+        "timestamp": "2026-12-13T10:02"
       }
     ],
-    "current_status": "已出動",
-    "status_history": [
+    "location_history": [
       {
-        "status": "已出動",
-        "timestamp": "2026-12-13T09:27:20.260777"
+        "location": "屏東縣麟洛鄉中正路",
+        "timestamp": "2026-12-13T09:23"
       }
     ]
   },
@@ -1320,26 +1551,32 @@
     "units_history": [
       {
         "units": "內埔分隊",
-        "timestamp": "2026-12-13T09:31:20.648220"
+        "timestamp": "2026-12-13T09:31"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T09:31:20.648220"
+        "timestamp": "2026-12-13T09:31"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T09:32:00"
+        "timestamp": "2026-12-13T09:32"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T09:50:00"
+        "timestamp": "2026-12-13T09:50"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T09:57:00"
+        "timestamp": "2026-12-13T09:57"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉南山路",
+        "timestamp": "2026-12-13T09:31"
       }
     ]
   },
@@ -1353,22 +1590,28 @@
     "units_history": [
       {
         "units": "琉球分隊",
-        "timestamp": "2026-12-13T09:36:20.349019"
+        "timestamp": "2026-12-13T09:36"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T09:36:20.349019"
+        "timestamp": "2026-12-13T09:36"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T10:22:00"
+        "timestamp": "2026-12-13T10:22"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T10:26:00"
+        "timestamp": "2026-12-13T10:26"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣琉球鄉中正路",
+        "timestamp": "2026-12-13T09:36"
       }
     ]
   },
@@ -1382,14 +1625,20 @@
     "units_history": [
       {
         "units": "",
-        "timestamp": "2026-12-13T09:38:20.392747"
+        "timestamp": "2026-12-13T09:38"
       }
     ],
     "current_status": "已受理",
     "status_history": [
       {
         "status": "已受理",
-        "timestamp": "2026-12-13T09:38:20.392747"
+        "timestamp": "2026-12-13T09:38"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市",
+        "timestamp": "2026-12-13T09:38"
       }
     ]
   },
@@ -1403,22 +1652,32 @@
     "units_history": [
       {
         "units": "東港分隊",
-        "timestamp": "2026-12-13T09:50:21.124117"
+        "timestamp": "2026-12-13T09:27"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T09:50:21.124117"
+        "timestamp": "2026-12-13T09:27"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T09:56:00"
+        "timestamp": "2026-12-13T09:56"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T10:03:00"
+        "timestamp": "2026-12-13T10:03"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣東港鎮大鵬灣/大鵬橋",
+        "timestamp": "2026-12-13T09:27"
+      },
+      {
+        "location": "屏東縣東港鎮福灣莊園往下部",
+        "timestamp": "2026-12-13T09:50"
       }
     ]
   },
@@ -1432,22 +1691,28 @@
     "units_history": [
       {
         "units": "潮州分隊,竹田分隊",
-        "timestamp": "2026-12-13T09:59:20.518886"
+        "timestamp": "2026-12-13T09:59"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T09:59:20.518886"
+        "timestamp": "2026-12-13T09:59"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T10:37:00"
+        "timestamp": "2026-12-13T10:37"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T10:46:00"
+        "timestamp": "2026-12-13T10:46"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣潮州鎮介壽路",
+        "timestamp": "2026-12-13T09:59"
       }
     ]
   },
@@ -1461,22 +1726,28 @@
     "units_history": [
       {
         "units": "內埔分隊",
-        "timestamp": "2026-12-13T10:00:21.699858"
+        "timestamp": "2026-12-13T10:00"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T10:00:21.699858"
+        "timestamp": "2026-12-13T10:00"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T10:57:00"
+        "timestamp": "2026-12-13T10:57"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T11:21:00"
+        "timestamp": "2026-12-13T11:21"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉昌南路",
+        "timestamp": "2026-12-13T10:00"
       }
     ]
   },
@@ -1490,26 +1761,32 @@
     "units_history": [
       {
         "units": "新埤分隊",
-        "timestamp": "2026-12-13T10:09:20.640573"
+        "timestamp": "2026-12-13T10:09"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T10:09:20.640573"
+        "timestamp": "2026-12-13T10:09"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T10:12:00"
+        "timestamp": "2026-12-13T10:12"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T10:57:00"
+        "timestamp": "2026-12-13T10:57"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T11:20:00"
+        "timestamp": "2026-12-13T11:20"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣新埤鄉中正路",
+        "timestamp": "2026-12-13T10:09"
       }
     ]
   },
@@ -1523,22 +1800,28 @@
     "units_history": [
       {
         "units": "崁頂分隊",
-        "timestamp": "2026-12-13T10:13:20.668374"
+        "timestamp": "2026-12-13T10:13"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T10:13:20.668374"
+        "timestamp": "2026-12-13T10:13"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T10:45:00"
+        "timestamp": "2026-12-13T10:45"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T11:01:00"
+        "timestamp": "2026-12-13T11:01"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣潮州鎮信義路",
+        "timestamp": "2026-12-13T10:13"
       }
     ]
   },
@@ -1552,18 +1835,24 @@
     "units_history": [
       {
         "units": "麟洛分隊",
-        "timestamp": "2026-12-13T10:18:20.777704"
+        "timestamp": "2026-12-13T10:18"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T10:18:20.777704"
+        "timestamp": "2026-12-13T10:18"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T11:02:00"
+        "timestamp": "2026-12-13T11:02"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉南寧路",
+        "timestamp": "2026-12-13T10:18"
       }
     ]
   },
@@ -1577,47 +1866,32 @@
     "units_history": [
       {
         "units": "萬丹分隊",
-        "timestamp": "2026-12-13T10:22:20.807644"
+        "timestamp": "2026-12-13T10:22"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T10:22:20.807644"
+        "timestamp": "2026-12-13T10:22"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T10:23:00"
+        "timestamp": "2026-12-13T10:23"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T11:14:00"
+        "timestamp": "2026-12-13T11:14"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T11:24:00"
-      }
-    ]
-  },
-  "9977d1beb577dad86f3e924f06be6c62": {
-    "time": "2026/12/13 10:33:08",
-    "category": "緊急救護",
-    "sub_category": "",
-    "location": "屏東縣東港鎮東港國小後面側門",
-    "units": "東港分隊",
-    "current_units": "東港分隊",
-    "units_history": [
-      {
-        "units": "東港分隊",
-        "timestamp": "2026-12-13T10:34:20.898238"
+        "timestamp": "2026-12-13T11:24"
       }
     ],
-    "current_status": "已出動",
-    "status_history": [
+    "location_history": [
       {
-        "status": "已出動",
-        "timestamp": "2026-12-13T10:34:20.898238"
+        "location": "屏東縣萬丹鄉田厝橋轉進納骨塔水溝旁",
+        "timestamp": "2026-12-13T10:22"
       }
     ]
   },
@@ -1631,22 +1905,28 @@
     "units_history": [
       {
         "units": "潮州分隊",
-        "timestamp": "2026-12-13T10:39:20.848410"
+        "timestamp": "2026-12-13T10:39"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T10:39:20.848410"
+        "timestamp": "2026-12-13T10:39"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T10:57:00"
+        "timestamp": "2026-12-13T10:57"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T10:58:00"
+        "timestamp": "2026-12-13T10:58"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣潮州鎮北門路",
+        "timestamp": "2026-12-13T10:39"
       }
     ]
   },
@@ -1660,22 +1940,32 @@
     "units_history": [
       {
         "units": "東港分隊",
-        "timestamp": "2026-12-13T10:43:20.809187"
+        "timestamp": "2026-12-13T10:34"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T10:43:20.809187"
+        "timestamp": "2026-12-13T10:34"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T10:58:00"
+        "timestamp": "2026-12-13T10:58"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T10:59:00"
+        "timestamp": "2026-12-13T10:59"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣東港鎮東港國小後面側門",
+        "timestamp": "2026-12-13T10:34"
+      },
+      {
+        "location": "屏東縣東港鎮東隆國小[屏東縣東港鎮共和街",
+        "timestamp": "2026-12-13T10:43"
       }
     ]
   },
@@ -1689,14 +1979,20 @@
     "units_history": [
       {
         "units": "",
-        "timestamp": "2026-12-13T10:47:20.874979"
+        "timestamp": "2026-12-13T10:47"
       }
     ],
     "current_status": "已受理",
     "status_history": [
       {
         "status": "已受理",
-        "timestamp": "2026-12-13T10:47:20.874979"
+        "timestamp": "2026-12-13T10:47"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣潮州鎮興美路",
+        "timestamp": "2026-12-13T10:47"
       }
     ]
   },
@@ -1710,14 +2006,20 @@
     "units_history": [
       {
         "units": "",
-        "timestamp": "2026-12-13T10:47:20.874979"
+        "timestamp": "2026-12-13T10:47"
       }
     ],
     "current_status": "已受理",
     "status_history": [
       {
         "status": "已受理",
-        "timestamp": "2026-12-13T10:47:20.874979"
+        "timestamp": "2026-12-13T10:47"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣萬巒鄉新生路",
+        "timestamp": "2026-12-13T10:47"
       }
     ]
   },
@@ -1731,18 +2033,24 @@
     "units_history": [
       {
         "units": "滿州分隊",
-        "timestamp": "2026-12-13T10:54:20.963540"
+        "timestamp": "2026-12-13T10:54"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T10:54:20.963540"
+        "timestamp": "2026-12-13T10:54"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T11:16:00"
+        "timestamp": "2026-12-13T11:16"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣滿州鄉中山路2巷",
+        "timestamp": "2026-12-13T10:54"
       }
     ]
   },
@@ -1756,22 +2064,28 @@
     "units_history": [
       {
         "units": "潮州分隊,竹田分隊",
-        "timestamp": "2026-12-13T11:20:21.214474"
+        "timestamp": "2026-12-13T11:20"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T11:20:21.214474"
+        "timestamp": "2026-12-13T11:20"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T11:43:00"
+        "timestamp": "2026-12-13T11:43"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T11:54:00"
+        "timestamp": "2026-12-13T11:54"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣潮州鎮中山路",
+        "timestamp": "2026-12-13T11:20"
       }
     ]
   },
@@ -1785,22 +2099,28 @@
     "units_history": [
       {
         "units": "枋寮分隊",
-        "timestamp": "2026-12-13T11:20:21.214474"
+        "timestamp": "2026-12-13T11:20"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T11:20:21.214474"
+        "timestamp": "2026-12-13T11:20"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T11:47:00"
+        "timestamp": "2026-12-13T11:47"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T11:59:00"
+        "timestamp": "2026-12-13T11:59"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣枋寮鄉蜈蜞路",
+        "timestamp": "2026-12-13T11:20"
       }
     ]
   },
@@ -1814,22 +2134,28 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T11:28:21.181716"
+        "timestamp": "2026-12-13T11:28"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T11:28:21.181716"
+        "timestamp": "2026-12-13T11:28"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T11:59:00"
+        "timestamp": "2026-12-13T11:59"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T12:05:00"
+        "timestamp": "2026-12-13T12:05"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市公園西路",
+        "timestamp": "2026-12-13T11:28"
       }
     ]
   },
@@ -1843,14 +2169,20 @@
     "units_history": [
       {
         "units": "",
-        "timestamp": "2026-12-13T11:41:20.260762"
+        "timestamp": "2026-12-13T11:41"
       }
     ],
     "current_status": "已受理",
     "status_history": [
       {
         "status": "已受理",
-        "timestamp": "2026-12-13T11:41:20.260762"
+        "timestamp": "2026-12-13T11:41"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣竹田鄉新莊洋路",
+        "timestamp": "2026-12-13T11:41"
       }
     ]
   },
@@ -1864,22 +2196,28 @@
     "units_history": [
       {
         "units": "公館分隊",
-        "timestamp": "2026-12-13T11:56:20.392426"
+        "timestamp": "2026-12-13T11:56"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T11:56:20.392426"
+        "timestamp": "2026-12-13T11:56"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T12:28:00"
+        "timestamp": "2026-12-13T12:28"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T12:43:00"
+        "timestamp": "2026-12-13T12:43"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市中華路",
+        "timestamp": "2026-12-13T11:56"
       }
     ]
   },
@@ -1893,43 +2231,28 @@
     "units_history": [
       {
         "units": "潮州分隊",
-        "timestamp": "2026-12-13T11:57:20.477310"
+        "timestamp": "2026-12-13T11:57"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T11:57:20.477310"
+        "timestamp": "2026-12-13T11:57"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T12:30:00"
+        "timestamp": "2026-12-13T12:30"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T12:53:00"
-      }
-    ]
-  },
-  "48fd84fb8e2da567adef81594db1f958": {
-    "time": "2026/12/13 11:56:06",
-    "category": "緊急救護",
-    "sub_category": "",
-    "location": "屏東縣恆春鎮紅材路",
-    "units": "恆春分隊",
-    "current_units": "恆春分隊",
-    "units_history": [
-      {
-        "units": "恆春分隊",
-        "timestamp": "2026-12-13T11:58:20.433551"
+        "timestamp": "2026-12-13T12:53"
       }
     ],
-    "current_status": "已出動",
-    "status_history": [
+    "location_history": [
       {
-        "status": "已出動",
-        "timestamp": "2026-12-13T11:58:20.433551"
+        "location": "屏東縣潮州鎮長榮街52巷",
+        "timestamp": "2026-12-13T11:57"
       }
     ]
   },
@@ -1943,22 +2266,32 @@
     "units_history": [
       {
         "units": "恆春分隊",
-        "timestamp": "2026-12-13T11:59:20.426459"
+        "timestamp": "2026-12-13T11:58"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T11:59:20.426459"
+        "timestamp": "2026-12-13T11:58"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T12:27:00"
+        "timestamp": "2026-12-13T12:27"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T12:32:00"
+        "timestamp": "2026-12-13T12:32"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣恆春鎮紅材路",
+        "timestamp": "2026-12-13T11:58"
+      },
+      {
+        "location": "屏東縣恆春鎮紅柴路",
+        "timestamp": "2026-12-13T11:59"
       }
     ]
   },
@@ -1972,72 +2305,28 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T12:38:20.676639"
+        "timestamp": "2026-12-13T12:38"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T12:38:20.676639"
+        "timestamp": "2026-12-13T12:38"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T13:03:00"
+        "timestamp": "2026-12-13T13:03"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T13:05:00"
-      }
-    ]
-  },
-  "cba166af03561319512f733538535ddf": {
-    "time": "2026/12/13 12:57:23",
-    "category": "火災",
-    "sub_category": "",
-    "location": "屏東縣滿州鄉茶山路",
-    "units": "滿州分隊",
-    "current_units": "滿州分隊",
-    "units_history": [
-      {
-        "units": "滿州分隊",
-        "timestamp": "2026-12-13T12:58:20.958099"
+        "timestamp": "2026-12-13T13:05"
       }
     ],
-    "current_status": "已返隊",
-    "status_history": [
+    "location_history": [
       {
-        "status": "已出動",
-        "timestamp": "2026-12-13T12:58:20.958099"
-      },
-      {
-        "status": "已返隊",
-        "timestamp": "2026-12-13T13:35:00"
-      }
-    ]
-  },
-  "4197b39bc75fcb3d8b72b8088da9b2c3": {
-    "time": "2026/12/13 12:59:32",
-    "category": "緊急救護",
-    "sub_category": "",
-    "location": "屏東縣恆春鎮山腳路",
-    "units": "恆春分隊",
-    "current_units": "恆春分隊",
-    "units_history": [
-      {
-        "units": "車城分隊",
-        "timestamp": "2026-12-13T13:00:20.902646"
-      },
-      {
-        "units": "恆春分隊",
-        "timestamp": "2026-12-13T13:01:00"
-      }
-    ],
-    "current_status": "已出動",
-    "status_history": [
-      {
-        "status": "已出動",
-        "timestamp": "2026-12-13T13:00:20.902646"
+        "location": "屏東縣屏東市民利路",
+        "timestamp": "2026-12-13T12:38"
       }
     ]
   },
@@ -2050,23 +2339,37 @@
     "current_units": "恆春分隊",
     "units_history": [
       {
+        "units": "車城分隊",
+        "timestamp": "2026-12-13T13:00"
+      },
+      {
         "units": "恆春分隊",
-        "timestamp": "2026-12-13T13:03:21.200676"
+        "timestamp": "2026-12-13T13:01"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T13:03:21.200676"
+        "timestamp": "2026-12-13T13:00"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T13:24:00"
+        "timestamp": "2026-12-13T13:24"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T13:25:00"
+        "timestamp": "2026-12-13T13:25"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣恆春鎮山腳路",
+        "timestamp": "2026-12-13T13:00"
+      },
+      {
+        "location": "屏東縣恆春鎮山脚路",
+        "timestamp": "2026-12-13T13:03"
       }
     ]
   },
@@ -2080,22 +2383,28 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T13:07:20.924843"
+        "timestamp": "2026-12-13T13:07"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T13:07:20.924843"
+        "timestamp": "2026-12-13T13:07"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T13:32:00"
+        "timestamp": "2026-12-13T13:32"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T13:42:00"
+        "timestamp": "2026-12-13T13:42"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市成功路208巷",
+        "timestamp": "2026-12-13T13:07"
       }
     ]
   },
@@ -2109,26 +2418,32 @@
     "units_history": [
       {
         "units": "萬丹分隊",
-        "timestamp": "2026-12-13T13:11:20.999065"
+        "timestamp": "2026-12-13T13:11"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T13:11:20.999065"
+        "timestamp": "2026-12-13T13:11"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T13:12:00"
+        "timestamp": "2026-12-13T13:12"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T13:44:00"
+        "timestamp": "2026-12-13T13:44"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T14:04:00"
+        "timestamp": "2026-12-13T14:04"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣萬丹鄉萬丹國小西小門與清潔隊中間",
+        "timestamp": "2026-12-13T13:11"
       }
     ]
   },
@@ -2142,43 +2457,28 @@
     "units_history": [
       {
         "units": "高樹分隊",
-        "timestamp": "2026-12-13T13:27:21.109337"
+        "timestamp": "2026-12-13T13:27"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T13:27:21.109337"
+        "timestamp": "2026-12-13T13:27"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T14:29:00"
+        "timestamp": "2026-12-13T14:29"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:00:00"
-      }
-    ]
-  },
-  "1138037733532970ae0486173d3bef7d": {
-    "time": "2026/12/13 12:57:23",
-    "category": "緊急救護",
-    "sub_category": "",
-    "location": "屏東縣滿州鄉茶山路",
-    "units": "滿州分隊",
-    "current_units": "滿州分隊",
-    "units_history": [
-      {
-        "units": "滿州分隊",
-        "timestamp": "2026-12-13T13:36:21.109468"
+        "timestamp": "2026-12-13T15:00"
       }
     ],
-    "current_status": "已返隊",
-    "status_history": [
+    "location_history": [
       {
-        "status": "已返隊",
-        "timestamp": "2026-12-13T13:36:21.109468"
+        "location": "屏東縣高樹鄉勝利路",
+        "timestamp": "2026-12-13T13:27"
       }
     ]
   },
@@ -2192,14 +2492,38 @@
     "units_history": [
       {
         "units": "滿州分隊",
-        "timestamp": "2026-12-13T13:37:21.166120"
+        "timestamp": "2026-12-13T12:58"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
+        "status": "已出動",
+        "timestamp": "2026-12-13T12:58"
+      },
+      {
         "status": "已返隊",
-        "timestamp": "2026-12-13T13:37:21.166120"
+        "timestamp": "2026-12-13T13:35"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣滿州鄉茶山路",
+        "timestamp": "2026-12-13T12:58"
+      }
+    ],
+    "changes": [
+      {
+        "field": "category",
+        "old": "火災",
+        "new": "緊急救護",
+        "timestamp": "2026-12-13T13:36"
+      },
+      {
+        "field": "category",
+        "old": "緊急救護",
+        "new": "其他",
+        "timestamp": "2026-12-13T13:37"
       }
     ]
   },
@@ -2213,22 +2537,28 @@
     "units_history": [
       {
         "units": "東港分隊",
-        "timestamp": "2026-12-13T13:48:21.222346"
+        "timestamp": "2026-12-13T13:48"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T13:48:21.222346"
+        "timestamp": "2026-12-13T13:48"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T14:02:00"
+        "timestamp": "2026-12-13T14:02"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T14:11:00"
+        "timestamp": "2026-12-13T14:11"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣東港鎮中正路",
+        "timestamp": "2026-12-13T13:48"
       }
     ]
   },
@@ -2242,22 +2572,28 @@
     "units_history": [
       {
         "units": "里港分隊",
-        "timestamp": "2026-12-13T13:58:21.185171"
+        "timestamp": "2026-12-13T13:58"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T13:58:21.185171"
+        "timestamp": "2026-12-13T13:58"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T14:52:00"
+        "timestamp": "2026-12-13T14:52"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:12:00"
+        "timestamp": "2026-12-13T15:12"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣里港鄉信國活動中心",
+        "timestamp": "2026-12-13T13:58"
       }
     ]
   },
@@ -2271,18 +2607,24 @@
     "units_history": [
       {
         "units": "東港分隊",
-        "timestamp": "2026-12-13T14:05:20.297988"
+        "timestamp": "2026-12-13T14:05"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T14:05:20.297988"
+        "timestamp": "2026-12-13T14:05"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T14:27:00"
+        "timestamp": "2026-12-13T14:27"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣東港鎮興東二街",
+        "timestamp": "2026-12-13T14:05"
       }
     ]
   },
@@ -2296,26 +2638,32 @@
     "units_history": [
       {
         "units": "南州分隊",
-        "timestamp": "2026-12-13T14:09:20.308034"
+        "timestamp": "2026-12-13T14:09"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T14:09:20.308034"
+        "timestamp": "2026-12-13T14:09"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T14:10:00"
+        "timestamp": "2026-12-13T14:10"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T14:44:00"
+        "timestamp": "2026-12-13T14:44"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:04:00"
+        "timestamp": "2026-12-13T15:04"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣南州鄉人和路1巷",
+        "timestamp": "2026-12-13T14:09"
       }
     ]
   },
@@ -2329,22 +2677,28 @@
     "units_history": [
       {
         "units": "林邊分隊",
-        "timestamp": "2026-12-13T14:11:20.344439"
+        "timestamp": "2026-12-13T14:11"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T14:11:20.344439"
+        "timestamp": "2026-12-13T14:11"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T14:46:00"
+        "timestamp": "2026-12-13T14:46"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:04:00"
+        "timestamp": "2026-12-13T15:04"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣林邊鄉成功路5巷",
+        "timestamp": "2026-12-13T14:11"
       }
     ]
   },
@@ -2358,18 +2712,24 @@
     "units_history": [
       {
         "units": "恆春分隊",
-        "timestamp": "2026-12-13T14:13:20.479490"
+        "timestamp": "2026-12-13T14:13"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T14:13:20.479490"
+        "timestamp": "2026-12-13T14:13"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T14:59:00"
+        "timestamp": "2026-12-13T14:59"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣恆春鎮省北路102巷",
+        "timestamp": "2026-12-13T14:13"
       }
     ]
   },
@@ -2383,22 +2743,28 @@
     "units_history": [
       {
         "units": "麟洛分隊",
-        "timestamp": "2026-12-13T14:20:20.460935"
+        "timestamp": "2026-12-13T14:20"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T14:20:20.460935"
+        "timestamp": "2026-12-13T14:20"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T14:50:00"
+        "timestamp": "2026-12-13T14:50"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:00:00"
+        "timestamp": "2026-12-13T15:00"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣麟洛鄉中正路光明巷",
+        "timestamp": "2026-12-13T14:20"
       }
     ]
   },
@@ -2412,22 +2778,28 @@
     "units_history": [
       {
         "units": "東港分隊",
-        "timestamp": "2026-12-13T14:27:20.518534"
+        "timestamp": "2026-12-13T14:27"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T14:27:20.518534"
+        "timestamp": "2026-12-13T14:27"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T14:51:00"
+        "timestamp": "2026-12-13T14:51"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T14:57:00"
+        "timestamp": "2026-12-13T14:57"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣東港鎮中正路二段29巷",
+        "timestamp": "2026-12-13T14:27"
       }
     ]
   },
@@ -2441,26 +2813,32 @@
     "units_history": [
       {
         "units": "萬丹分隊",
-        "timestamp": "2026-12-13T14:39:20.621658"
+        "timestamp": "2026-12-13T14:39"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T14:39:20.621658"
+        "timestamp": "2026-12-13T14:39"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T14:40:00"
+        "timestamp": "2026-12-13T14:40"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T15:10:00"
+        "timestamp": "2026-12-13T15:10"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:28:00"
+        "timestamp": "2026-12-13T15:28"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣萬丹鄉大昌路",
+        "timestamp": "2026-12-13T14:39"
       }
     ]
   },
@@ -2474,22 +2852,28 @@
     "units_history": [
       {
         "units": "枋寮分隊",
-        "timestamp": "2026-12-13T14:49:20.685314"
+        "timestamp": "2026-12-13T14:49"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T14:49:20.685314"
+        "timestamp": "2026-12-13T14:49"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T15:24:00"
+        "timestamp": "2026-12-13T15:24"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:27:00"
+        "timestamp": "2026-12-13T15:27"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣枋寮鄉縣立枋寮高中/後門",
+        "timestamp": "2026-12-13T14:49"
       }
     ]
   },
@@ -2503,26 +2887,32 @@
     "units_history": [
       {
         "units": "佳冬分隊",
-        "timestamp": "2026-12-13T14:53:20.740879"
+        "timestamp": "2026-12-13T14:53"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T14:53:20.740879"
+        "timestamp": "2026-12-13T14:53"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T14:54:00"
+        "timestamp": "2026-12-13T14:54"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T15:27:00"
+        "timestamp": "2026-12-13T15:27"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:36:00"
+        "timestamp": "2026-12-13T15:36"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣枋寮鄉中正大路",
+        "timestamp": "2026-12-13T14:53"
       }
     ]
   },
@@ -2536,22 +2926,28 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T14:54:20.910130"
+        "timestamp": "2026-12-13T14:54"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T14:54:20.910130"
+        "timestamp": "2026-12-13T14:54"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T15:28:00"
+        "timestamp": "2026-12-13T15:28"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:31:00"
+        "timestamp": "2026-12-13T15:31"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市中山路",
+        "timestamp": "2026-12-13T14:54"
       }
     ]
   },
@@ -2565,22 +2961,28 @@
     "units_history": [
       {
         "units": "公館分隊",
-        "timestamp": "2026-12-13T14:55:20.719332"
+        "timestamp": "2026-12-13T14:55"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T14:55:20.719332"
+        "timestamp": "2026-12-13T14:55"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T15:16:00"
+        "timestamp": "2026-12-13T15:16"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:20:00"
+        "timestamp": "2026-12-13T15:20"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市光復路",
+        "timestamp": "2026-12-13T14:55"
       }
     ]
   },
@@ -2594,22 +2996,28 @@
     "units_history": [
       {
         "units": "麟洛分隊",
-        "timestamp": "2026-12-13T15:02:20.864864"
+        "timestamp": "2026-12-13T15:02"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T15:02:20.864864"
+        "timestamp": "2026-12-13T15:02"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T15:32:00"
+        "timestamp": "2026-12-13T15:32"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:42:00"
+        "timestamp": "2026-12-13T15:42"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣竹田鄉義永路",
+        "timestamp": "2026-12-13T15:02"
       }
     ]
   },
@@ -2623,18 +3031,24 @@
     "units_history": [
       {
         "units": "滿州分隊",
-        "timestamp": "2026-12-13T15:04:21.314079"
+        "timestamp": "2026-12-13T15:04"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T15:04:21.314079"
+        "timestamp": "2026-12-13T15:04"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T16:02:00"
+        "timestamp": "2026-12-13T16:02"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣滿州鄉萬得路",
+        "timestamp": "2026-12-13T15:04"
       }
     ]
   },
@@ -2648,22 +3062,28 @@
     "units_history": [
       {
         "units": "東港分隊",
-        "timestamp": "2026-12-13T15:14:20.844671"
+        "timestamp": "2026-12-13T15:14"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T15:14:20.844671"
+        "timestamp": "2026-12-13T15:14"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T15:50:00"
+        "timestamp": "2026-12-13T15:50"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:54:00"
+        "timestamp": "2026-12-13T15:54"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣東港鎮下部路",
+        "timestamp": "2026-12-13T15:14"
       }
     ]
   },
@@ -2677,34 +3097,40 @@
     "units_history": [
       {
         "units": "公館分隊",
-        "timestamp": "2026-12-13T15:20:20.960189"
+        "timestamp": "2026-12-13T15:20"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T15:20:20.960189"
+        "timestamp": "2026-12-13T15:20"
       },
       {
         "status": "已到達",
-        "timestamp": "2026-12-13T15:23:00"
+        "timestamp": "2026-12-13T15:23"
       },
       {
         "status": "已離院",
-        "timestamp": "2026-12-13T15:33:00"
+        "timestamp": "2026-12-13T15:33"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T15:34:00"
+        "timestamp": "2026-12-13T15:34"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T15:41:00"
+        "timestamp": "2026-12-13T15:41"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:57:00"
+        "timestamp": "2026-12-13T15:57"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市林森路",
+        "timestamp": "2026-12-13T15:20"
       }
     ]
   },
@@ -2718,22 +3144,28 @@
     "units_history": [
       {
         "units": "南州分隊",
-        "timestamp": "2026-12-13T15:28:20.975703"
+        "timestamp": "2026-12-13T15:28"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T15:28:20.975703"
+        "timestamp": "2026-12-13T15:28"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T16:00:00"
+        "timestamp": "2026-12-13T16:00"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T16:16:00"
+        "timestamp": "2026-12-13T16:16"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣南州鄉萬華路10巷",
+        "timestamp": "2026-12-13T15:28"
       }
     ]
   },
@@ -2747,26 +3179,32 @@
     "units_history": [
       {
         "units": "春日分隊",
-        "timestamp": "2026-12-13T15:35:21.113621"
+        "timestamp": "2026-12-13T15:35"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T15:35:21.113621"
+        "timestamp": "2026-12-13T15:35"
       },
       {
         "status": "已到達",
-        "timestamp": "2026-12-13T15:41:00"
+        "timestamp": "2026-12-13T15:41"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T16:07:00"
+        "timestamp": "2026-12-13T16:07"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T16:10:00"
+        "timestamp": "2026-12-13T16:10"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣春日鄉圓山路",
+        "timestamp": "2026-12-13T15:35"
       }
     ]
   },
@@ -2780,22 +3218,28 @@
     "units_history": [
       {
         "units": "佳冬分隊",
-        "timestamp": "2026-12-13T15:36:21.111518"
+        "timestamp": "2026-12-13T15:36"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T15:36:21.111518"
+        "timestamp": "2026-12-13T15:36"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T15:46:00"
+        "timestamp": "2026-12-13T15:46"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T15:52:00"
+        "timestamp": "2026-12-13T15:52"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣佳冬鄉、台一線430K南下方向",
+        "timestamp": "2026-12-13T15:36"
       }
     ]
   },
@@ -2809,26 +3253,32 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T15:37:21.103802"
+        "timestamp": "2026-12-13T15:37"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T15:37:21.103802"
+        "timestamp": "2026-12-13T15:37"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T15:38:00"
+        "timestamp": "2026-12-13T15:38"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T16:06:00"
+        "timestamp": "2026-12-13T16:06"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T16:08:00"
+        "timestamp": "2026-12-13T16:08"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市勝利路",
+        "timestamp": "2026-12-13T15:37"
       }
     ]
   },
@@ -2842,22 +3292,28 @@
     "units_history": [
       {
         "units": "東港分隊",
-        "timestamp": "2026-12-13T15:41:21.114816"
+        "timestamp": "2026-12-13T15:41"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T15:41:21.114816"
+        "timestamp": "2026-12-13T15:41"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T15:58:00"
+        "timestamp": "2026-12-13T15:58"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T16:04:00"
+        "timestamp": "2026-12-13T16:04"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣東港鎮大潭路",
+        "timestamp": "2026-12-13T15:41"
       }
     ]
   },
@@ -2871,22 +3327,28 @@
     "units_history": [
       {
         "units": "公館分隊,新園分隊,萬丹分隊",
-        "timestamp": "2026-12-13T15:52:21.104299"
+        "timestamp": "2026-12-13T15:52"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T15:52:21.104299"
+        "timestamp": "2026-12-13T15:52"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T16:07:00"
+        "timestamp": "2026-12-13T16:07"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T17:08:00"
+        "timestamp": "2026-12-13T17:08"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣萬丹鄉西環路568巷",
+        "timestamp": "2026-12-13T15:52"
       }
     ]
   },
@@ -2900,22 +3362,28 @@
     "units_history": [
       {
         "units": "東港分隊",
-        "timestamp": "2026-12-13T16:07:21.183092"
+        "timestamp": "2026-12-13T16:07"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T16:07:21.183092"
+        "timestamp": "2026-12-13T16:07"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T16:33:00"
+        "timestamp": "2026-12-13T16:33"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T16:39:00"
+        "timestamp": "2026-12-13T16:39"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣東港鎮新新海鮮餐廳後方大鵬灣往跨海大橋路",
+        "timestamp": "2026-12-13T16:07"
       }
     ]
   },
@@ -2929,22 +3397,28 @@
     "units_history": [
       {
         "units": "車城分隊",
-        "timestamp": "2026-12-13T16:16:21.236972"
+        "timestamp": "2026-12-13T16:16"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T16:16:21.236972"
+        "timestamp": "2026-12-13T16:16"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T16:56:00"
+        "timestamp": "2026-12-13T16:56"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T17:16:00"
+        "timestamp": "2026-12-13T17:16"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣車城鄉中山路",
+        "timestamp": "2026-12-13T16:16"
       }
     ]
   },
@@ -2958,22 +3432,28 @@
     "units_history": [
       {
         "units": "南州分隊",
-        "timestamp": "2026-12-13T16:20:21.279635"
+        "timestamp": "2026-12-13T16:20"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T16:20:21.279635"
+        "timestamp": "2026-12-13T16:20"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T16:50:00"
+        "timestamp": "2026-12-13T16:50"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T17:06:00"
+        "timestamp": "2026-12-13T17:06"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣東港鎮新生三路",
+        "timestamp": "2026-12-13T16:20"
       }
     ]
   },
@@ -2987,22 +3467,28 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T16:33:20.428280"
+        "timestamp": "2026-12-13T16:33"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T16:33:20.428280"
+        "timestamp": "2026-12-13T16:33"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T17:04:00"
+        "timestamp": "2026-12-13T17:04"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T17:07:00"
+        "timestamp": "2026-12-13T17:07"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市逢甲路",
+        "timestamp": "2026-12-13T16:33"
       }
     ]
   },
@@ -3016,22 +3502,28 @@
     "units_history": [
       {
         "units": "公館分隊",
-        "timestamp": "2026-12-13T16:51:20.562854"
+        "timestamp": "2026-12-13T16:51"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T16:51:20.562854"
+        "timestamp": "2026-12-13T16:51"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T17:18:00"
+        "timestamp": "2026-12-13T17:18"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T17:30:00"
+        "timestamp": "2026-12-13T17:30"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市大春路177巷",
+        "timestamp": "2026-12-13T16:51"
       }
     ]
   },
@@ -3045,22 +3537,28 @@
     "units_history": [
       {
         "units": "枋寮分隊",
-        "timestamp": "2026-12-13T16:54:20.531139"
+        "timestamp": "2026-12-13T16:54"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T16:54:20.531139"
+        "timestamp": "2026-12-13T16:54"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T17:04:00"
+        "timestamp": "2026-12-13T17:04"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T17:23:00"
+        "timestamp": "2026-12-13T17:23"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣枋寮鄉中正大路",
+        "timestamp": "2026-12-13T16:54"
       }
     ]
   },
@@ -3074,22 +3572,28 @@
     "units_history": [
       {
         "units": "高級救護隊",
-        "timestamp": "2026-12-13T16:57:20.710889"
+        "timestamp": "2026-12-13T16:57"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T16:57:20.710889"
+        "timestamp": "2026-12-13T16:57"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T17:21:00"
+        "timestamp": "2026-12-13T17:21"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T17:30:00"
+        "timestamp": "2026-12-13T17:30"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東中山公園[屏東縣屏東市公園路",
+        "timestamp": "2026-12-13T16:57"
       }
     ]
   },
@@ -3103,18 +3607,24 @@
     "units_history": [
       {
         "units": "竹田分隊",
-        "timestamp": "2026-12-13T16:58:20.645574"
+        "timestamp": "2026-12-13T16:58"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T16:58:20.645574"
+        "timestamp": "2026-12-13T16:58"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T17:55:00"
+        "timestamp": "2026-12-13T17:55"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣竹田鄉龍門路",
+        "timestamp": "2026-12-13T16:58"
       }
     ]
   },
@@ -3128,22 +3638,28 @@
     "units_history": [
       {
         "units": "麟洛分隊",
-        "timestamp": "2026-12-13T17:06:20.700746"
+        "timestamp": "2026-12-13T17:06"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T17:06:20.700746"
+        "timestamp": "2026-12-13T17:06"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T17:34:00"
+        "timestamp": "2026-12-13T17:34"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T17:40:00"
+        "timestamp": "2026-12-13T17:40"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣長治鄉香楊路",
+        "timestamp": "2026-12-13T17:06"
       }
     ]
   },
@@ -3157,34 +3673,40 @@
     "units_history": [
       {
         "units": "墾丁分隊",
-        "timestamp": "2026-12-13T17:07:20.659538"
+        "timestamp": "2026-12-13T17:07"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T17:07:20.659538"
+        "timestamp": "2026-12-13T17:07"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T17:08:00"
+        "timestamp": "2026-12-13T17:08"
       },
       {
         "status": "已到達",
-        "timestamp": "2026-12-13T17:11:00"
+        "timestamp": "2026-12-13T17:11"
       },
       {
         "status": "已離院",
-        "timestamp": "2026-12-13T17:20:00"
+        "timestamp": "2026-12-13T17:20"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T17:40:00"
+        "timestamp": "2026-12-13T17:40"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T17:58:00"
+        "timestamp": "2026-12-13T17:58"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣恆春鎮墾丁路",
+        "timestamp": "2026-12-13T17:07"
       }
     ]
   },
@@ -3198,22 +3720,28 @@
     "units_history": [
       {
         "units": "長治分隊",
-        "timestamp": "2026-12-13T17:17:20.787116"
+        "timestamp": "2026-12-13T17:17"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T17:17:20.787116"
+        "timestamp": "2026-12-13T17:17"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T17:18:00"
+        "timestamp": "2026-12-13T17:18"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T17:45:00"
+        "timestamp": "2026-12-13T17:45"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣長治鄉復興路",
+        "timestamp": "2026-12-13T17:17"
       }
     ]
   },
@@ -3227,42 +3755,48 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T17:21:21.593801"
+        "timestamp": "2026-12-13T17:21"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T17:21:21.593801"
+        "timestamp": "2026-12-13T17:21"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T17:22:00"
+        "timestamp": "2026-12-13T17:22"
       },
       {
         "status": "已到達",
-        "timestamp": "2026-12-13T17:27:00"
+        "timestamp": "2026-12-13T17:27"
       },
       {
         "status": "已離院",
-        "timestamp": "2026-12-13T17:32:00"
+        "timestamp": "2026-12-13T17:32"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T17:33:00"
+        "timestamp": "2026-12-13T17:33"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T17:45:00"
+        "timestamp": "2026-12-13T17:45"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T17:56:00"
+        "timestamp": "2026-12-13T17:56"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T18:00:00"
+        "timestamp": "2026-12-13T18:00"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市忠孝路和公正四街",
+        "timestamp": "2026-12-13T17:21"
       }
     ]
   },
@@ -3276,22 +3810,28 @@
     "units_history": [
       {
         "units": "內埔分隊",
-        "timestamp": "2026-12-13T17:30:20.883436"
+        "timestamp": "2026-12-13T17:30"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T17:30:20.883436"
+        "timestamp": "2026-12-13T17:30"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T18:03:00"
+        "timestamp": "2026-12-13T18:03"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T18:18:00"
+        "timestamp": "2026-12-13T18:18"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉內埔共融公園",
+        "timestamp": "2026-12-13T17:30"
       }
     ]
   },
@@ -3305,14 +3845,20 @@
     "units_history": [
       {
         "units": "",
-        "timestamp": "2026-12-13T17:30:20.883436"
+        "timestamp": "2026-12-13T17:30"
       }
     ],
     "current_status": "已受理",
     "status_history": [
       {
         "status": "已受理",
-        "timestamp": "2026-12-13T17:30:20.883436"
+        "timestamp": "2026-12-13T17:30"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣崁頂鄉南州路1巷",
+        "timestamp": "2026-12-13T17:30"
       }
     ]
   },
@@ -3326,22 +3872,28 @@
     "units_history": [
       {
         "units": "公館分隊",
-        "timestamp": "2026-12-13T17:35:20.913486"
+        "timestamp": "2026-12-13T17:35"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T17:35:20.913486"
+        "timestamp": "2026-12-13T17:35"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T18:17:00"
+        "timestamp": "2026-12-13T18:17"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T18:32:00"
+        "timestamp": "2026-12-13T18:32"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市竹圍巷",
+        "timestamp": "2026-12-13T17:35"
       }
     ]
   },
@@ -3355,22 +3907,28 @@
     "units_history": [
       {
         "units": "高樹分隊",
-        "timestamp": "2026-12-13T17:36:20.985133"
+        "timestamp": "2026-12-13T17:36"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T17:36:20.985133"
+        "timestamp": "2026-12-13T17:36"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T18:00:00"
+        "timestamp": "2026-12-13T18:00"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T18:04:00"
+        "timestamp": "2026-12-13T18:04"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣高樹鄉往高美大橋方向",
+        "timestamp": "2026-12-13T17:36"
       }
     ]
   },
@@ -3384,34 +3942,40 @@
     "units_history": [
       {
         "units": "長治分隊",
-        "timestamp": "2026-12-13T17:45:20.993218"
+        "timestamp": "2026-12-13T17:45"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T17:45:20.993218"
+        "timestamp": "2026-12-13T17:45"
       },
       {
         "status": "已到達",
-        "timestamp": "2026-12-13T17:48:00"
+        "timestamp": "2026-12-13T17:48"
       },
       {
         "status": "已離院",
-        "timestamp": "2026-12-13T18:00:00"
+        "timestamp": "2026-12-13T18:00"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T18:03:00"
+        "timestamp": "2026-12-13T18:03"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T18:18:00"
+        "timestamp": "2026-12-13T18:18"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T18:29:00"
+        "timestamp": "2026-12-13T18:29"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市華正路",
+        "timestamp": "2026-12-13T17:45"
       }
     ]
   },
@@ -3425,14 +3989,20 @@
     "units_history": [
       {
         "units": "",
-        "timestamp": "2026-12-13T17:52:21.011382"
+        "timestamp": "2026-12-13T17:52"
       }
     ],
     "current_status": "已受理",
     "status_history": [
       {
         "status": "已受理",
-        "timestamp": "2026-12-13T17:52:21.011382"
+        "timestamp": "2026-12-13T17:52"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣新園鄉媽祖一巷",
+        "timestamp": "2026-12-13T17:52"
       }
     ]
   },
@@ -3446,18 +4016,24 @@
     "units_history": [
       {
         "units": "佳冬分隊",
-        "timestamp": "2026-12-13T17:53:21.086767"
+        "timestamp": "2026-12-13T17:53"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T17:53:21.086767"
+        "timestamp": "2026-12-13T17:53"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T19:36:00"
+        "timestamp": "2026-12-13T19:36"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣佳冬鄉戰備跑道[屏東縣佳冬鄉中山路",
+        "timestamp": "2026-12-13T17:53"
       }
     ]
   },
@@ -3471,14 +4047,20 @@
     "units_history": [
       {
         "units": "",
-        "timestamp": "2026-12-13T17:55:21.047825"
+        "timestamp": "2026-12-13T17:55"
       }
     ],
     "current_status": "已受理",
     "status_history": [
       {
         "status": "已受理",
-        "timestamp": "2026-12-13T17:55:21.047825"
+        "timestamp": "2026-12-13T17:55"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣枋寮鄉中山路",
+        "timestamp": "2026-12-13T17:55"
       }
     ]
   },
@@ -3492,22 +4074,28 @@
     "units_history": [
       {
         "units": "內埔分隊",
-        "timestamp": "2026-12-13T18:18:21.113948"
+        "timestamp": "2026-12-13T18:18"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T18:18:21.113948"
+        "timestamp": "2026-12-13T18:18"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T18:46:00"
+        "timestamp": "2026-12-13T18:46"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T18:54:00"
+        "timestamp": "2026-12-13T18:54"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉新東路",
+        "timestamp": "2026-12-13T18:18"
       }
     ]
   },
@@ -3521,26 +4109,32 @@
     "units_history": [
       {
         "units": "龍泉分隊",
-        "timestamp": "2026-12-13T18:25:21.161414"
+        "timestamp": "2026-12-13T18:25"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T18:25:21.161414"
+        "timestamp": "2026-12-13T18:25"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T18:26:00"
+        "timestamp": "2026-12-13T18:26"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T19:00:00"
+        "timestamp": "2026-12-13T19:00"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T19:03:00"
+        "timestamp": "2026-12-13T19:03"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉大新路102巷",
+        "timestamp": "2026-12-13T18:25"
       }
     ]
   },
@@ -3554,22 +4148,28 @@
     "units_history": [
       {
         "units": "屏東分隊,高級救護隊",
-        "timestamp": "2026-12-13T18:32:21.232000"
+        "timestamp": "2026-12-13T18:32"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T18:32:21.232000"
+        "timestamp": "2026-12-13T18:32"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T18:43:00"
+        "timestamp": "2026-12-13T18:43"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T19:11:00"
+        "timestamp": "2026-12-13T19:11"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市海豐街",
+        "timestamp": "2026-12-13T18:32"
       }
     ]
   },
@@ -3583,26 +4183,32 @@
     "units_history": [
       {
         "units": "高樹分隊",
-        "timestamp": "2026-12-13T18:41:21.404590"
+        "timestamp": "2026-12-13T18:41"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T18:41:21.404590"
+        "timestamp": "2026-12-13T18:41"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T18:42:00"
+        "timestamp": "2026-12-13T18:42"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T19:38:00"
+        "timestamp": "2026-12-13T19:38"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T19:48:00"
+        "timestamp": "2026-12-13T19:48"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣高樹鄉民生巷",
+        "timestamp": "2026-12-13T18:41"
       }
     ]
   },
@@ -3616,30 +4222,36 @@
     "units_history": [
       {
         "units": "麟洛分隊",
-        "timestamp": "2026-12-13T18:46:21.307195"
+        "timestamp": "2026-12-13T18:46"
       },
       {
         "units": "內埔分隊,麟洛分隊",
-        "timestamp": "2026-12-13T18:54:00"
+        "timestamp": "2026-12-13T18:54"
       },
       {
         "units": "麟洛分隊",
-        "timestamp": "2026-12-13T18:55:00"
+        "timestamp": "2026-12-13T18:55"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T18:46:21.307195"
+        "timestamp": "2026-12-13T18:46"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T19:23:00"
+        "timestamp": "2026-12-13T19:23"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T19:27:00"
+        "timestamp": "2026-12-13T19:27"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉中正路",
+        "timestamp": "2026-12-13T18:46"
       }
     ]
   },
@@ -3653,26 +4265,32 @@
     "units_history": [
       {
         "units": "內埔分隊",
-        "timestamp": "2026-12-13T18:48:20.256943"
+        "timestamp": "2026-12-13T18:48"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T18:48:20.256943"
+        "timestamp": "2026-12-13T18:48"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T18:49:00"
+        "timestamp": "2026-12-13T18:49"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T19:15:00"
+        "timestamp": "2026-12-13T19:15"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T19:30:00"
+        "timestamp": "2026-12-13T19:30"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉建平路",
+        "timestamp": "2026-12-13T18:48"
       }
     ]
   },
@@ -3686,26 +4304,32 @@
     "units_history": [
       {
         "units": "新園分隊",
-        "timestamp": "2026-12-13T18:49:20.230648"
+        "timestamp": "2026-12-13T18:49"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T18:49:20.230648"
+        "timestamp": "2026-12-13T18:49"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T18:50:00"
+        "timestamp": "2026-12-13T18:50"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T19:48:00"
+        "timestamp": "2026-12-13T19:48"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T19:49:00"
+        "timestamp": "2026-12-13T19:49"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣新園鄉媽祖一巷",
+        "timestamp": "2026-12-13T18:49"
       }
     ]
   },
@@ -3719,26 +4343,32 @@
     "units_history": [
       {
         "units": "東港分隊",
-        "timestamp": "2026-12-13T18:53:20.362855"
+        "timestamp": "2026-12-13T18:53"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T18:53:20.362855"
+        "timestamp": "2026-12-13T18:53"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T18:54:00"
+        "timestamp": "2026-12-13T18:54"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T19:11:00"
+        "timestamp": "2026-12-13T19:11"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T19:21:00"
+        "timestamp": "2026-12-13T19:21"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣新園鄉鹽洲路280巷",
+        "timestamp": "2026-12-13T18:53"
       }
     ]
   },
@@ -3752,22 +4382,28 @@
     "units_history": [
       {
         "units": "牡丹分隊",
-        "timestamp": "2026-12-13T18:57:20.453507"
+        "timestamp": "2026-12-13T18:57"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T18:57:20.453507"
+        "timestamp": "2026-12-13T18:57"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T20:05:00"
+        "timestamp": "2026-12-13T20:05"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T20:51:00"
+        "timestamp": "2026-12-13T20:51"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣牡丹鄉牡丹路",
+        "timestamp": "2026-12-13T18:57"
       }
     ]
   },
@@ -3781,22 +4417,28 @@
     "units_history": [
       {
         "units": "公館分隊",
-        "timestamp": "2026-12-13T19:08:20.536287"
+        "timestamp": "2026-12-13T19:08"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T19:08:20.536287"
+        "timestamp": "2026-12-13T19:08"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T19:37:00"
+        "timestamp": "2026-12-13T19:37"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T19:47:00"
+        "timestamp": "2026-12-13T19:47"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東縣縣民公園/地坑",
+        "timestamp": "2026-12-13T19:08"
       }
     ]
   },
@@ -3810,22 +4452,28 @@
     "units_history": [
       {
         "units": "長治分隊",
-        "timestamp": "2026-12-13T19:11:20.452368"
+        "timestamp": "2026-12-13T19:11"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T19:11:20.452368"
+        "timestamp": "2026-12-13T19:11"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T19:44:00"
+        "timestamp": "2026-12-13T19:44"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T19:51:00"
+        "timestamp": "2026-12-13T19:51"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣長治鄉光華巷",
+        "timestamp": "2026-12-13T19:11"
       }
     ]
   },
@@ -3839,55 +4487,32 @@
     "units_history": [
       {
         "units": "里港分隊",
-        "timestamp": "2026-12-13T19:22:20.487712"
+        "timestamp": "2026-12-13T19:22"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T19:22:20.487712"
+        "timestamp": "2026-12-13T19:22"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T19:23:00"
+        "timestamp": "2026-12-13T19:23"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T20:04:00"
+        "timestamp": "2026-12-13T20:04"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T20:31:00"
-      }
-    ]
-  },
-  "9a2f78fb266985711d2c5c6f37378840": {
-    "time": "2026/12/13 19:24:49",
-    "category": "火災",
-    "sub_category": "",
-    "location": "屏東縣鹽埔鄉久愛村大廟",
-    "units": "鹽埔分隊",
-    "current_units": "鹽埔分隊",
-    "units_history": [
-      {
-        "units": "鹽埔分隊",
-        "timestamp": "2026-12-13T19:27:20.627348"
+        "timestamp": "2026-12-13T20:31"
       }
     ],
-    "current_status": "已返隊",
-    "status_history": [
+    "location_history": [
       {
-        "status": "已派遣",
-        "timestamp": "2026-12-13T19:27:20.627348"
-      },
-      {
-        "status": "已出動",
-        "timestamp": "2026-12-13T19:28:00"
-      },
-      {
-        "status": "已返隊",
-        "timestamp": "2026-12-13T20:07:00"
+        "location": "屏東縣里港鄉塔樓路",
+        "timestamp": "2026-12-13T19:22"
       }
     ]
   },
@@ -3901,22 +4526,28 @@
     "units_history": [
       {
         "units": "東港分隊",
-        "timestamp": "2026-12-13T19:30:20.555539"
+        "timestamp": "2026-12-13T19:30"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T19:30:20.555539"
+        "timestamp": "2026-12-13T19:30"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T20:08:00"
+        "timestamp": "2026-12-13T20:08"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T20:09:00"
+        "timestamp": "2026-12-13T20:09"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣新園鄉鹽琉線碼頭[新園鄉新興路",
+        "timestamp": "2026-12-13T19:30"
       }
     ]
   },
@@ -3930,22 +4561,28 @@
     "units_history": [
       {
         "units": "萬丹分隊",
-        "timestamp": "2026-12-13T19:45:20.691451"
+        "timestamp": "2026-12-13T19:45"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T19:45:20.691451"
+        "timestamp": "2026-12-13T19:45"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T19:58:00"
+        "timestamp": "2026-12-13T19:58"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T20:01:00"
+        "timestamp": "2026-12-13T20:01"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣萬丹鄉和平東路",
+        "timestamp": "2026-12-13T19:45"
       }
     ]
   },
@@ -3959,22 +4596,28 @@
     "units_history": [
       {
         "units": "車城分隊",
-        "timestamp": "2026-12-13T19:46:20.703147"
+        "timestamp": "2026-12-13T19:46"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T19:46:20.703147"
+        "timestamp": "2026-12-13T19:46"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T21:12:00"
+        "timestamp": "2026-12-13T21:12"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T21:14:00"
+        "timestamp": "2026-12-13T21:14"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣牡丹鄉大梅路",
+        "timestamp": "2026-12-13T19:46"
       }
     ]
   },
@@ -3988,22 +4631,28 @@
     "units_history": [
       {
         "units": "九如分隊",
-        "timestamp": "2026-12-13T19:47:20.742816"
+        "timestamp": "2026-12-13T19:47"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T19:47:20.742816"
+        "timestamp": "2026-12-13T19:47"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T20:24:00"
+        "timestamp": "2026-12-13T20:24"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T20:48:00"
+        "timestamp": "2026-12-13T20:48"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣九如鄉九如路",
+        "timestamp": "2026-12-13T19:47"
       }
     ]
   },
@@ -4017,26 +4666,32 @@
     "units_history": [
       {
         "units": "鹽埔分隊",
-        "timestamp": "2026-12-13T19:55:20.835179"
+        "timestamp": "2026-12-13T19:55"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T19:55:20.835179"
+        "timestamp": "2026-12-13T19:55"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T19:56:00"
+        "timestamp": "2026-12-13T19:56"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T20:56:00"
+        "timestamp": "2026-12-13T20:56"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T21:27:00"
+        "timestamp": "2026-12-13T21:27"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣里港鄉鐵店路",
+        "timestamp": "2026-12-13T19:55"
       }
     ]
   },
@@ -4050,26 +4705,32 @@
     "units_history": [
       {
         "units": "萬丹分隊",
-        "timestamp": "2026-12-13T20:16:20.863811"
+        "timestamp": "2026-12-13T20:16"
       },
       {
         "units": "新園分隊,萬丹分隊",
-        "timestamp": "2026-12-13T20:22:00"
+        "timestamp": "2026-12-13T20:22"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T20:16:20.863811"
+        "timestamp": "2026-12-13T20:16"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T21:01:00"
+        "timestamp": "2026-12-13T21:01"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T21:24:00"
+        "timestamp": "2026-12-13T21:24"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣萬丹鄉崙頂路",
+        "timestamp": "2026-12-13T20:16"
       }
     ]
   },
@@ -4083,18 +4744,24 @@
     "units_history": [
       {
         "units": "龍泉分隊",
-        "timestamp": "2026-12-13T20:23:21.004968"
+        "timestamp": "2026-12-13T20:23"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T20:23:21.004968"
+        "timestamp": "2026-12-13T20:23"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T20:55:00"
+        "timestamp": "2026-12-13T20:55"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉聯通街329巷",
+        "timestamp": "2026-12-13T20:23"
       }
     ]
   },
@@ -4108,22 +4775,28 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T20:40:21.071825"
+        "timestamp": "2026-12-13T20:40"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T20:40:21.071825"
+        "timestamp": "2026-12-13T20:40"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T21:11:00"
+        "timestamp": "2026-12-13T21:11"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T21:16:00"
+        "timestamp": "2026-12-13T21:16"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市林森路",
+        "timestamp": "2026-12-13T20:40"
       }
     ]
   },
@@ -4137,22 +4810,28 @@
     "units_history": [
       {
         "units": "公館分隊",
-        "timestamp": "2026-12-13T20:59:21.308141"
+        "timestamp": "2026-12-13T20:59"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T20:59:21.308141"
+        "timestamp": "2026-12-13T20:59"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T21:33:00"
+        "timestamp": "2026-12-13T21:33"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T21:46:00"
+        "timestamp": "2026-12-13T21:46"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市和生路",
+        "timestamp": "2026-12-13T20:59"
       }
     ]
   },
@@ -4166,30 +4845,36 @@
     "units_history": [
       {
         "units": "屏東分隊",
-        "timestamp": "2026-12-13T21:16:20.416221"
+        "timestamp": "2026-12-13T21:16"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T21:16:20.416221"
+        "timestamp": "2026-12-13T21:16"
       },
       {
         "status": "已到達",
-        "timestamp": "2026-12-13T21:26:00"
+        "timestamp": "2026-12-13T21:26"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T21:37:00"
+        "timestamp": "2026-12-13T21:37"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T22:00:00"
+        "timestamp": "2026-12-13T22:00"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T22:04:00"
+        "timestamp": "2026-12-13T22:04"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市建國路",
+        "timestamp": "2026-12-13T21:16"
       }
     ]
   },
@@ -4203,22 +4888,28 @@
     "units_history": [
       {
         "units": "麟洛分隊",
-        "timestamp": "2026-12-13T21:18:21.635977"
+        "timestamp": "2026-12-13T21:18"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T21:18:21.635977"
+        "timestamp": "2026-12-13T21:18"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T22:16:00"
+        "timestamp": "2026-12-13T22:16"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T22:22:00"
+        "timestamp": "2026-12-13T22:22"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市屏東火車站[屏東縣屏東市光復路",
+        "timestamp": "2026-12-13T21:18"
       }
     ]
   },
@@ -4232,26 +4923,32 @@
     "units_history": [
       {
         "units": "長治分隊",
-        "timestamp": "2026-12-13T21:19:20.539491"
+        "timestamp": "2026-12-13T21:19"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T21:19:20.539491"
+        "timestamp": "2026-12-13T21:19"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T21:20:00"
+        "timestamp": "2026-12-13T21:20"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T22:23:00"
+        "timestamp": "2026-12-13T22:23"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T22:36:00"
+        "timestamp": "2026-12-13T22:36"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣鹽埔鄉大仁東街",
+        "timestamp": "2026-12-13T21:19"
       }
     ]
   },
@@ -4265,22 +4962,28 @@
     "units_history": [
       {
         "units": "潮州分隊",
-        "timestamp": "2026-12-13T21:25:20.386489"
+        "timestamp": "2026-12-13T21:25"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T21:25:20.386489"
+        "timestamp": "2026-12-13T21:25"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T21:53:00"
+        "timestamp": "2026-12-13T21:53"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T21:55:00"
+        "timestamp": "2026-12-13T21:55"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣潮州鎮大同路",
+        "timestamp": "2026-12-13T21:25"
       }
     ]
   },
@@ -4294,18 +4997,24 @@
     "units_history": [
       {
         "units": "萬丹分隊",
-        "timestamp": "2026-12-13T21:29:20.514996"
+        "timestamp": "2026-12-13T21:29"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T21:29:20.514996"
+        "timestamp": "2026-12-13T21:29"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T22:07:00"
+        "timestamp": "2026-12-13T22:07"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣屏東市建國路",
+        "timestamp": "2026-12-13T21:29"
       }
     ]
   },
@@ -4319,22 +5028,28 @@
     "units_history": [
       {
         "units": "內埔分隊,瑪家分隊,龍泉分隊",
-        "timestamp": "2026-12-13T21:31:20.455290"
+        "timestamp": "2026-12-13T21:31"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T21:31:20.455290"
+        "timestamp": "2026-12-13T21:31"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T21:41:00"
+        "timestamp": "2026-12-13T21:41"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T23:02:00"
+        "timestamp": "2026-12-13T23:02"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉聯通街403巷",
+        "timestamp": "2026-12-13T21:31"
       }
     ]
   },
@@ -4348,22 +5063,28 @@
     "units_history": [
       {
         "units": "高樹分隊",
-        "timestamp": "2026-12-13T21:32:20.509768"
+        "timestamp": "2026-12-13T21:32"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T21:32:20.509768"
+        "timestamp": "2026-12-13T21:32"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T22:19:00"
+        "timestamp": "2026-12-13T22:19"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T22:37:00"
+        "timestamp": "2026-12-13T22:37"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣高樹鄉高華商場56號",
+        "timestamp": "2026-12-13T21:32"
       }
     ]
   },
@@ -4377,18 +5098,24 @@
     "units_history": [
       {
         "units": "新園分隊",
-        "timestamp": "2026-12-13T21:45:20.681743"
+        "timestamp": "2026-12-13T21:45"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T21:45:20.681743"
+        "timestamp": "2026-12-13T21:45"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T22:08:00"
+        "timestamp": "2026-12-13T22:08"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣萬丹鄉中興路",
+        "timestamp": "2026-12-13T21:45"
       }
     ]
   },
@@ -4402,14 +5129,36 @@
     "units_history": [
       {
         "units": "鹽埔分隊",
-        "timestamp": "2026-12-13T22:21:20.783770"
+        "timestamp": "2026-12-13T19:27"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
+        "status": "已派遣",
+        "timestamp": "2026-12-13T19:27"
+      },
+      {
+        "status": "已出動",
+        "timestamp": "2026-12-13T19:28"
+      },
+      {
         "status": "已返隊",
-        "timestamp": "2026-12-13T22:21:20.783770"
+        "timestamp": "2026-12-13T20:07"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣鹽埔鄉久愛村大廟",
+        "timestamp": "2026-12-13T19:27"
+      }
+    ],
+    "changes": [
+      {
+        "field": "category",
+        "old": "火災",
+        "new": "其他",
+        "timestamp": "2026-12-13T22:21"
       }
     ]
   },
@@ -4423,22 +5172,28 @@
     "units_history": [
       {
         "units": "滿州分隊",
-        "timestamp": "2026-12-13T22:23:20.879817"
+        "timestamp": "2026-12-13T22:23"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T22:23:20.879817"
+        "timestamp": "2026-12-13T22:23"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T22:24:00"
+        "timestamp": "2026-12-13T22:24"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T23:28:00"
+        "timestamp": "2026-12-13T23:28"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣滿州鄉長樂派出所",
+        "timestamp": "2026-12-13T22:23"
       }
     ]
   },
@@ -4452,22 +5207,28 @@
     "units_history": [
       {
         "units": "萬丹分隊",
-        "timestamp": "2026-12-13T22:23:20.879817"
+        "timestamp": "2026-12-13T22:23"
       }
     ],
     "current_status": "已返隊",
     "status_history": [
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T22:23:20.879817"
+        "timestamp": "2026-12-13T22:23"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T22:40:00"
+        "timestamp": "2026-12-13T22:40"
       },
       {
         "status": "已返隊",
-        "timestamp": "2026-12-13T22:51:00"
+        "timestamp": "2026-12-13T22:51"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣萬丹鄉社皮路",
+        "timestamp": "2026-12-13T22:23"
       }
     ]
   },
@@ -4481,34 +5242,40 @@
     "units_history": [
       {
         "units": "瑪家分隊",
-        "timestamp": "2026-12-13T22:51:20.982374"
+        "timestamp": "2026-12-13T22:51"
       }
     ],
     "current_status": "返隊中",
     "status_history": [
       {
         "status": "已派遣",
-        "timestamp": "2026-12-13T22:51:20.982374"
+        "timestamp": "2026-12-13T22:51"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T22:55:00"
+        "timestamp": "2026-12-13T22:55"
       },
       {
         "status": "已到達",
-        "timestamp": "2026-12-13T22:58:00"
+        "timestamp": "2026-12-13T22:58"
       },
       {
         "status": "已離院",
-        "timestamp": "2026-12-13T23:00:00"
+        "timestamp": "2026-12-13T23:00"
       },
       {
         "status": "已出動",
-        "timestamp": "2026-12-13T23:01:00"
+        "timestamp": "2026-12-13T23:01"
       },
       {
         "status": "返隊中",
-        "timestamp": "2026-12-13T23:20:00"
+        "timestamp": "2026-12-13T23:20"
+      }
+    ],
+    "location_history": [
+      {
+        "location": "屏東縣內埔鄉成功路",
+        "timestamp": "2026-12-13T22:51"
       }
     ]
   }

@@ -226,6 +226,30 @@
             box-shadow: 0 2px 6px rgba(211, 47, 47, 0.25);
         }
 
+        .crawler-status {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--bg-card);
+            padding: 10px 15px;
+            border-radius: 6px;
+            border-left: 4px solid var(--status-color);
+            margin-bottom: 20px;
+            font-size: 0.95em;
+            --status-color: #999999;
+        }
+        .crawler-status::before {
+            content: "";
+            flex: none;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--status-color);
+        }
+        .crawler-status.ok { --status-color: #2A9D8F; }
+        .crawler-status.warn { --status-color: #E9A100; }
+        .crawler-status.error { --status-color: #E63946; font-weight: bold; }
+
         @media screen and (max-width: 768px) {
             .controls {
                 flex-direction: column;
@@ -311,6 +335,8 @@
 	<a href="http://s05.flagcounter.com/more/DBp"><img src="https://s05.flagcounter.com/count/DBp/bg_FFF3CD/txt_856404/border_FFF3CD/columns_2/maxflags_10/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Free counters!" border="0"></a>
 	</div>
 
+    <div id="crawlerStatus" class="crawler-status" role="status">爬蟲狀態讀取中...</div>
+
      <div class="controls">
         <label for="datePicker" class="query-label">以日期查詢：</label>
         <input type="date" id="datePicker">
@@ -393,6 +419,58 @@
         renderTable(data, `目前顯示區間：${dateStr}`);
     }
 
+    // ====== 爬蟲狀態 indicator ======
+    const WARN_MINUTES = 10;   // 超過幾分鐘沒有成功就顯示黃燈
+    const ERROR_MINUTES = 20;  // 超過幾分鐘沒有成功就顯示紅燈
+    let crawlerStatus = null;
+
+    function formatAge(minutes) {
+        if (minutes < 1) return '不到 1 分鐘前';
+        if (minutes < 60) return `${Math.floor(minutes)} 分鐘前`;
+        if (minutes < 1440) return `${Math.floor(minutes / 60)} 小時 ${Math.floor(minutes % 60)} 分鐘前`;
+        return `${Math.floor(minutes / 1440)} 天 ${Math.floor(minutes % 1440 / 60)} 小時前`;
+    }
+
+    function renderCrawlerStatus() {
+        const box = document.getElementById('crawlerStatus');
+        const minutesSince = t => t ? Math.max(0, (Date.now() - new Date(t)) / 60000) : Infinity;
+
+        if (!crawlerStatus) {
+            box.className = 'crawler-status';
+            box.innerText = '無法讀取爬蟲狀態';
+            return;
+        }
+
+        const successAge = minutesSince(crawlerStatus.last_success);
+        const attemptAge = minutesSince(crawlerStatus.last_attempt);
+        const lastText = crawlerStatus.last_success
+            ? `上次成功取得資料：${formatAge(successAge)}（${new Date(crawlerStatus.last_success).toLocaleString('zh-TW', {
+                timeZone: 'Asia/Taipei', hour12: false, month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit'
+            })}）`
+            : '尚無成功紀錄';
+
+        if (successAge <= WARN_MINUTES) {
+            box.className = 'crawler-status ok';
+            box.innerText = `爬蟲運作正常，${lastText}`;
+            return;
+        }
+        // 爬蟲仍有在嘗試 → 目標網站的問題；連嘗試都沒有 → 爬蟲本身的問題
+        const reason = attemptAge <= WARN_MINUTES ? '資料來源網站無法連線或異常' : '爬蟲可能已停止運作';
+        box.className = 'crawler-status ' + (successAge > ERROR_MINUTES ? 'error' : 'warn');
+        box.innerText = `${reason}，${lastText}`;
+    }
+
+    async function updateCrawlerStatus() {
+        try {
+            const response = await fetch(`${dataFolder}status.json?_=${Date.now()}`);
+            if (!response.ok) throw new Error(response.status);
+            crawlerStatus = await response.json();
+        } catch (error) {
+            console.warn('無法讀取爬蟲狀態', error);  // 保留上次讀到的內容，時間仍會繼續累加
+        }
+        renderCrawlerStatus();
+    }
+
 	function renderTable(dataObj, statusText) {
         const tbody = document.getElementById('eventBody');
         tbody.innerHTML = ''; 
@@ -446,10 +524,26 @@
                 }).join('') + '</ul>';
             }
 
+            // 3. 產生【發生地點】歷史時間軸 HTML
+            let locationHtml = event.location;
+            if (event.location_history && event.location_history.length > 0) {
+                locationHtml = '<ul class="history-list">' + event.location_history.map(hist => {
+                    const timeStr = new Date(hist.timestamp).toLocaleTimeString('zh-TW', { 
+                        hour12: false, 
+                        hour: '2-digit', 
+                        minute: '2-digit' 
+                    });
+                    return `<li class="history-item">
+                                <span class="time-badge">${timeStr}</span> 
+                                <span>${hist.location}</span>
+                            </li>`;
+                }).join('') + '</ul>';
+            }
+
             tr.innerHTML = `
                 <td data-label="受理時間">${event.time}</td>
                 <td data-label="案類">${event.category}</td>
-                <td data-label="發生地點">${event.location}</td>
+                <td data-label="發生地點">${locationHtml}</td>
                 <td data-label="派遣分隊">${unitsHtml}</td>
                 <td data-label="狀態" class="status-highlight">${event.current_status || event.status || ''}</td>
                 <td data-label="時間軸"><ul class="history-list">${statusHistoryHtml}</ul></td>
@@ -458,7 +552,11 @@
         });
     }
 
-    window.onload = loadDefaultView;
+    window.onload = () => {
+        loadDefaultView();
+        updateCrawlerStatus();
+        setInterval(updateCrawlerStatus, 60000);
+    };
 </script>
 </body>
 </html>
