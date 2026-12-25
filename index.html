@@ -229,15 +229,15 @@
         .crawler-status {
             display: flex;
             align-items: center;
-            gap: 10px;
-            background: var(--bg-card);
-            padding: 10px 15px;
+            background: #999999;
+            padding: 10px 5px;
             border-radius: 6px;
-            border-left: 4px solid var(--status-color);
             margin-bottom: 20px;
             font-size: 0.95em;
-            --status-color: #999999;
+			font-weight: bold;
+			color: white;
         }
+		
         .crawler-status::before {
             content: "";
             flex: none;
@@ -247,9 +247,9 @@
             background: var(--status-color);
 			font-weight: bold;
         }
-        .crawler-status.ok { --status-color: #3ACC35; }
-        .crawler-status.warn { --status-color: #EDD04C; }
-        .crawler-status.error { --status-color: #F54025; }
+        .crawler-status.ok { background: #1E7E34; color: #FFFFFF}
+        .crawler-status.warn { background: #9A6700; color: #FFFFFF}
+        .crawler-status.error { background: #CB2333; color: #FFFFFF}
 
         @media screen and (max-width: 768px) {
             .controls {
@@ -445,14 +445,14 @@
         const successAge = minutesSince(crawlerStatus.last_success);
         const attemptAge = minutesSince(crawlerStatus.last_attempt);
         const lastText = crawlerStatus.last_success
-            ? `上次成功取得資料：${formatAge(successAge)}（${new Date(crawlerStatus.last_success).toLocaleString('zh-TW', {
+            ? `資料更新時間: ${formatAge(successAge)} (${new Date(crawlerStatus.last_success).toLocaleString('zh-TW', {
                 timeZone: 'Asia/Taipei', hour12: false, month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit'
-            })}）`
+            })})`
             : '無成功紀錄';
 
         if (successAge <= WARN_MINUTES) {
             box.className = 'crawler-status ok';
-            box.innerText = `爬蟲狀況正常，${lastText}`;
+            box.innerText = `爬蟲正常，${lastText}`;
             return;
         }
         
