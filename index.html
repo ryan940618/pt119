@@ -524,6 +524,22 @@
                 }).join('') + '</ul>';
             }
 
+            // 案類時間軸 (很少變動，有變動過才顯示)
+            let categoryHtml = event.category || '';
+            if (event.category_history && event.category_history.length > 1) {
+                categoryHtml = '<ul class="history-list">' + event.category_history.map(hist => {
+                    const timeStr = new Date(hist.timestamp).toLocaleTimeString('zh-TW', { 
+                        hour12: false, 
+                        hour: '2-digit', 
+                        minute: '2-digit' 
+                    });
+                    return `<li class="history-item">
+                                <span class="time-badge">${timeStr}</span> 
+                                <span style="white-space: nowrap;">${hist.category}</span>
+                            </li>`;
+                }).join('') + '</ul>';
+            }
+
             // 發生地點時間軸
             let locationHtml = event.location;
             if (event.location_history && event.location_history.length > 0) {
@@ -542,7 +558,7 @@
 
             tr.innerHTML = `
                 <td data-label="受理時間">${event.time}</td>
-                <td data-label="案類">${event.category}</td>
+                <td data-label="案類">${categoryHtml}</td>
                 <td data-label="發生地點">${locationHtml}</td>
                 <td data-label="派遣分隊">${unitsHtml}</td>
                 <td data-label="狀態" class="status-highlight">${event.current_status || event.status || ''}</td>

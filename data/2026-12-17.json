@@ -2,6 +2,12 @@
   "fbe91262d0fb0bc36582e8ab7bfbff7a": {
     "time": "2026/12/17 00:01:35",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T00:03"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣長治鄉長興路",
     "units": "長治分隊",
@@ -37,6 +43,12 @@
   "7a4c0ab0b4596d778e14f36dc61f1064": {
     "time": "2026/12/17 00:38:31",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T00:39"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市武愛街",
     "units": "公館分隊",
@@ -80,6 +92,12 @@
   "9e3547d7a047da354a0f203867494579": {
     "time": "2026/12/17 00:36:54",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T00:40"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬丹鄉萬大橋/高雄往屏東接近下橋處[屏東縣萬丹鄉台88]",
     "units": "",
@@ -107,6 +125,12 @@
   "f83caef1b506e35ea39facd402c97952": {
     "time": "2026/12/17 01:10:57",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T01:12"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市",
     "units": "屏東分隊",
@@ -150,6 +174,12 @@
   "3b24b30b03022149c8f0ed08e991f704": {
     "time": "2026/12/17 01:16:23",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T01:18"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市廣東南路",
     "units": "公館分隊",
@@ -189,6 +219,12 @@
   "22758dd95c1611da1c1364979267ecad": {
     "time": "2026/12/17 02:46:39",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T02:47"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮上海路",
     "units": "潮州分隊",
@@ -228,6 +264,12 @@
   "9294a75da047457791f7dc21bb930c2c": {
     "time": "2026/12/17 03:03:24",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T03:04"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市中華路",
     "units": "屏東分隊",
@@ -259,6 +301,12 @@
   "ca15cd1f7c94c71ee86a414145353648": {
     "time": "2026/12/17 04:11:31",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T04:12"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市林森路東段71巷",
     "units": "屏東分隊",
@@ -298,6 +346,12 @@
   "0853f06c7308b057debad74dc393674f": {
     "time": "2026/12/17 04:22:50",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T04:24"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣竹田鄉大生路",
     "units": "竹田分隊",
@@ -333,6 +387,16 @@
   "5abae65402215cb7a95c06c656ce3503": {
     "time": "2026/12/17 04:25:11",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "火災",
+        "timestamp": "2026-12-17T04:26"
+      },
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T04:28"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣九如鄉三多路286巷",
     "units": "九如分隊",
@@ -359,19 +423,17 @@
         "location": "屏東縣九如鄉三多路286巷",
         "timestamp": "2026-12-17T04:26"
       }
-    ],
-    "changes": [
-      {
-        "field": "category",
-        "old": "火災",
-        "new": "緊急救護",
-        "timestamp": "2026-12-17T04:28"
-      }
     ]
   },
   "77d202cd870cc13b4e79d060e0d0e0bd": {
     "time": "2026/12/17 05:02:10",
     "category": "火災",
+    "category_history": [
+      {
+        "category": "火災",
+        "timestamp": "2026-12-17T05:03"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣九如鄉三多路286巷",
     "units": "九如分隊",
@@ -399,6 +461,12 @@
   "5d0aac22208de7464704c9a4fa1e4e39": {
     "time": "2026/12/17 05:26:21",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T05:28"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣三地門鄉青山村民族巷",
     "units": "高樹分隊",
@@ -438,6 +506,12 @@
   "4e9ba1d0f8dfbb420c53c5cd64f52aeb": {
     "time": "2026/12/17 06:03:40",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T06:05"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬丹鄉惠崙路",
     "units": "萬丹分隊",
@@ -477,6 +551,12 @@
   "50981b8f828ef67a05f14ba17aa364ac": {
     "time": "2026/12/17 06:12:59",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T06:14"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市金城街",
     "units": "屏東分隊",
@@ -512,6 +592,12 @@
   "e8f041b42a70703c615d5c6c1fe679d8": {
     "time": "2026/12/17 06:19:05",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T06:20"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣東港鎮船頭路",
     "units": "東港分隊",
@@ -547,6 +633,12 @@
   "85d24bf529a0a17d9405381cf4e7c897": {
     "time": "2026/12/17 06:20:28",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T06:21"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣崁頂鄉田寮路",
     "units": "崁頂分隊",
@@ -586,6 +678,12 @@
   "71f41cf0fe109d58e8cddf4c3f834695": {
     "time": "2026/12/17 06:53:16",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T06:54"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市武順街30巷",
     "units": "公館分隊",
@@ -621,6 +719,12 @@
   "3f514c04c35d7a65ca6f6e89bd47a82a": {
     "time": "2026/12/17 07:02:51",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T07:04"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市",
     "units": "屏東分隊",
@@ -656,6 +760,12 @@
   "85e1d92694b6b7756981c3b7c9e2a36e": {
     "time": "2026/12/17 07:03:59",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T07:05"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣新園鄉雙園大橋往高雄方向",
     "units": "新園分隊",
@@ -691,6 +801,12 @@
   "75e110d5835c735e82f2bc4abae51502": {
     "time": "2026/12/17 07:12:01",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T07:13"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮三星路",
     "units": "潮州分隊",
@@ -722,6 +838,12 @@
   "72f8b362d9a34ec83532286b92d17abd": {
     "time": "2026/12/17 07:14:21",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T07:15"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市民享一路",
     "units": "麟洛分隊",
@@ -757,6 +879,12 @@
   "705daa32104240cf2d622c80672b1daf": {
     "time": "2026/12/17 07:17:49",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T07:19"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬丹鄉萬新路",
     "units": "萬丹分隊",
@@ -804,6 +932,12 @@
   "404918ed467a6e52f6f6a52b26f81c90": {
     "time": "2026/12/17 07:20:40",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T07:22"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市民享一路和廣東路189巷",
     "units": "長治分隊",
@@ -847,6 +981,12 @@
   "234c46a41a6ea296045bb79573cd04fb": {
     "time": "2026/12/17 07:23:23",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T07:24"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣新園鄉聖心路",
     "units": "東港分隊",
@@ -886,6 +1026,12 @@
   "490689da506fd312340864371ddbb4f6": {
     "time": "2026/12/17 07:33:42",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T07:34"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬巒鄉褒忠路",
     "units": "萬巒分隊",
@@ -921,6 +1067,12 @@
   "d486ebdf35128b9fb29d29176519a245": {
     "time": "2026/12/17 07:44:22",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T07:45"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣高樹鄉舊庄村光復路",
     "units": "高樹分隊",
@@ -956,6 +1108,12 @@
   "861d531b2867df82d9d71a221749e816": {
     "time": "2026/12/17 07:55:17",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T07:56"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮永坤路",
     "units": "潮州分隊",
@@ -991,6 +1149,12 @@
   "580b11b16e4cd8193933f9a2d652ed1d": {
     "time": "2026/12/17 07:58:44",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:00"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣東港鎮台17和下部路",
     "units": "東港分隊",
@@ -1026,6 +1190,12 @@
   "547637e3488191349f149000df2c5993": {
     "time": "2026/12/17 07:58:37",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:00"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市香揚巷",
     "units": "屏東分隊",
@@ -1061,6 +1231,12 @@
   "b762709c9c71521c794b497860662d1a": {
     "time": "2026/12/17 08:00:28",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:01"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣內埔鄉廣濟路",
     "units": "內埔分隊",
@@ -1096,6 +1272,12 @@
   "29909ff9f5d0f4da73a5518a85384849": {
     "time": "2026/12/17 07:59:52",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:01"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬巒鄉萬德路",
     "units": "泰武分隊",
@@ -1131,6 +1313,12 @@
   "17be5d4da501717e2d995f84716e02c6": {
     "time": "2026/12/17 08:06:07",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:07"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣鹽埔鄉振興村博愛街",
     "units": "瑪家分隊",
@@ -1170,6 +1358,12 @@
   "7aee2d257385f613907f734cb3cf84a8": {
     "time": "2026/12/17 08:07:01",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:08"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬丹鄉崙頂路749巷",
     "units": "萬丹分隊",
@@ -1205,6 +1399,12 @@
   "191050e2edbbeb352687d287e9d3c6a4": {
     "time": "2026/12/17 08:24:18",
     "category": "其他",
+    "category_history": [
+      {
+        "category": "其他",
+        "timestamp": "2026-12-17T08:25"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣佳冬鄉大安街",
     "units": "",
@@ -1232,6 +1432,12 @@
   "9f612b087f37db25b0f01223e482a5e6": {
     "time": "2026/12/17 08:34:46",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:35"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市大豐路",
     "units": "屏東分隊",
@@ -1267,6 +1473,12 @@
   "18feabb9f4d3466dfac3ebac7cddc722": {
     "time": "2026/12/17 08:36:46",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:38"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣內埔鄉中正路",
     "units": "內埔分隊",
@@ -1310,6 +1522,12 @@
   "f3e37c38a732e9d08d3077178af50e19": {
     "time": "2026/12/17 08:38:11",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:39"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮介壽路",
     "units": "潮州分隊,竹田分隊",
@@ -1349,6 +1567,12 @@
   "c2fda7fac945fd31abfa249a2ba97c13": {
     "time": "2026/12/17 08:56:54",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:58"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣東港鎮新興三街",
     "units": "東港分隊",
@@ -1384,6 +1608,12 @@
   "0a5f8ad9be4efc68c87789470471e74c": {
     "time": "2026/12/17 08:58:36",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:59"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣南州鄉七塊路",
     "units": "南州分隊",
@@ -1419,6 +1649,12 @@
   "d52c371dce89a488b64ab0667a316323": {
     "time": "2026/12/17 08:56:58",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T08:59"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬巒鄉新安路",
     "units": "萬巒分隊",
@@ -1454,6 +1690,12 @@
   "55c26a54877886f308d5f059a72ad9df": {
     "time": "2026/12/17 08:58:57",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T09:01"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣新園鄉港西村鐵路",
     "units": "新園分隊",
@@ -1493,6 +1735,12 @@
   "aa2965a54cc92e23c2b7f15f508dd5da": {
     "time": "2026/12/17 09:13:10",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T09:15"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮盧山路",
     "units": "崁頂分隊",
@@ -1528,6 +1776,12 @@
   "784eded2335965cfc6b81481e8e6711a": {
     "time": "2026/12/17 09:16:42",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T09:18"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬巒鄉信敏路",
     "units": "內埔分隊",
@@ -1563,6 +1817,12 @@
   "a359024503caf68734dfa0577750057a": {
     "time": "2026/12/17 09:19:08",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T09:20"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬丹鄉崙中路",
     "units": "萬丹分隊",
@@ -1598,6 +1858,12 @@
   "2b49ac492be04be8cdc1ceb15cdf1f3e": {
     "time": "2026/12/17 09:31:19",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T09:33"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣崁頂鄉力社路",
     "units": "崁頂分隊",
@@ -1633,6 +1899,12 @@
   "648fc9bdb01ef3da277ef46375ae7e83": {
     "time": "2026/12/17 09:57:13",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T09:58"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市豐榮街50巷",
     "units": "屏東分隊",
@@ -1668,6 +1940,12 @@
   "f16b0c3a07ceacb48778b22408c3f4be": {
     "time": "2026/12/17 10:09:06",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T10:10"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮光輪路56巷",
     "units": "潮州分隊",
@@ -1703,6 +1981,12 @@
   "cebd5fa3d32a08ce0556c100ae0f4341": {
     "time": "2026/12/17 10:12:56",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T10:14"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣佳冬鄉中山路",
     "units": "佳冬分隊",
@@ -1738,6 +2022,12 @@
   "9d3879e11ca9893dd93e256e5abfd8bd": {
     "time": "2026/12/17 10:16:38",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T10:18"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣鹽埔鄉中正路",
     "units": "瑪家分隊",
@@ -1773,6 +2063,12 @@
   "d32697e3879db6c3d7382af47e5b1e7c": {
     "time": "2026/12/17 10:17:45",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T10:20"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣新園鄉透過經緯度轉換GIS座標(22.5473,120.4677)",
     "units": "新園分隊",
@@ -1808,6 +2104,12 @@
   "05b77e9c805136cbba426c16816392eb": {
     "time": "2026/12/17 10:20:21",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T10:21"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣新園鄉義仁路",
     "units": "東港分隊",
@@ -1843,6 +2145,12 @@
   "670a4369165ab785919a4dac49905245": {
     "time": "2026/12/17 10:28:37",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T10:30"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣里港鄉茄苳路",
     "units": "里港分隊",
@@ -1878,6 +2186,12 @@
   "66eb98ae4fe7657a2d48a15bc49d55f9": {
     "time": "2026/12/17 10:35:38",
     "category": "其他",
+    "category_history": [
+      {
+        "category": "其他",
+        "timestamp": "2026-12-17T10:36"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣佳冬鄉大同路299巷",
     "units": "",
@@ -1905,6 +2219,12 @@
   "c737e31bd7ee89960be389a8a750b89d": {
     "time": "2026/12/17 10:34:02",
     "category": "其他",
+    "category_history": [
+      {
+        "category": "其他",
+        "timestamp": "2026-12-17T10:38"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮皇傑檢驗廠",
     "units": "來義分隊",
@@ -1932,6 +2252,12 @@
   "910ad7dd266b3cfa859b3f835d82fd2e": {
     "time": "2026/12/17 10:41:13",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T10:42"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣鹽埔鄉七賢街",
     "units": "鹽埔分隊",
@@ -1967,6 +2293,12 @@
   "e94099ad51f50eaf88eb2d661e43be53": {
     "time": "2026/12/17 10:46:56",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T10:47"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市大同北路",
     "units": "屏東分隊",
@@ -2006,6 +2338,12 @@
   "8e857f00be9ed152375d3577d0ce5d7e": {
     "time": "2026/12/17 10:57:41",
     "category": "火災",
+    "category_history": [
+      {
+        "category": "火災",
+        "timestamp": "2026-12-17T10:59"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣佳冬鄉炯興路",
     "units": "佳冬分隊",
@@ -2041,6 +2379,12 @@
   "235c8e588b37ec2814b2fedb87825226": {
     "time": "2026/12/17 11:00:49",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:01"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣長治鄉華安街102巷",
     "units": "長治分隊",
@@ -2080,6 +2424,12 @@
   "bb5d4ba452183d949b3f7c1d84306515": {
     "time": "2026/12/17 11:08:51",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:10"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣南州鄉社邊路",
     "units": "南州分隊",
@@ -2115,6 +2465,12 @@
   "74c0e32115b9b1a1bd8d4b582f7d9200": {
     "time": "2026/12/17 11:15:18",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:16"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬丹鄉新鐘路3巷",
     "units": "新園分隊",
@@ -2142,6 +2498,12 @@
   "ac384114b0ae77eb1c12b949df211086": {
     "time": "2026/12/17 11:17:07",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:18"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣竹田鄉永豐路",
     "units": "竹田分隊",
@@ -2177,6 +2539,12 @@
   "d4f790953928839773e58a52f266c971": {
     "time": "2026/12/17 11:13:31",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:15"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬丹鄉新鐘路3巷",
     "units": "萬丹分隊",
@@ -2216,6 +2584,12 @@
   "efd68e7003a8f5b5bc0b34b9f92c8bd4": {
     "time": "2026/12/17 11:25:02",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:25"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市古松西巷",
     "units": "屏東分隊",
@@ -2255,6 +2629,12 @@
   "8029f6c58504f3756de158e3321ee998": {
     "time": "2026/12/17 11:24:06",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:25"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣高樹鄉南貫路",
     "units": "高樹分隊",
@@ -2294,6 +2674,12 @@
   "eb22092b6b76e88c14fe6bda9f3df5fb": {
     "time": "2026/12/17 11:24:51",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:26"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣竹田鄉三和路",
     "units": "潮州分隊",
@@ -2329,6 +2715,12 @@
   "d16326cbb083341a027925d6c5808023": {
     "time": "2026/12/17 11:30:15",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:31"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣內埔鄉中勝路",
     "units": "龍泉分隊",
@@ -2364,6 +2756,12 @@
   "03d792336e70ef7da1f0f15f22371360": {
     "time": "2026/12/17 11:40:20",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:41"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣鹽埔鄉四維路",
     "units": "九如分隊",
@@ -2399,6 +2797,12 @@
   "96a336d288391687f72cde976ebe94d8": {
     "time": "2026/12/17 11:45:07",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:46"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市中正路",
     "units": "公館分隊",
@@ -2434,6 +2838,12 @@
   "fd3761f52643e25a77d2b3921628dd46": {
     "time": "2026/12/17 11:45:25",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:48"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣鹽埔鄉光明街",
     "units": "鹽埔分隊",
@@ -2469,6 +2879,12 @@
   "4d5ca68b2b14818c7a130555acfeb9a9": {
     "time": "2026/12/17 11:54:42",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:56"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣東港鎮明德一路",
     "units": "東港分隊",
@@ -2504,6 +2920,12 @@
   "8496602e070153232b0b3ffa0570bf4e": {
     "time": "2026/12/17 11:56:26",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T11:57"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣鹽埔鄉光明街",
     "units": "鹽埔分隊",
@@ -2539,6 +2961,12 @@
   "753a6a643041121c10084981c96466b4": {
     "time": "2026/12/17 12:06:24",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T12:07"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣林邊鄉中林路",
     "units": "林邊分隊",
@@ -2574,6 +3002,12 @@
   "21fe62ba84602051d3502473491b3f20": {
     "time": "2026/12/17 12:11:42",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T12:12"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣內埔鄉屏科大內農研系館",
     "units": "龍泉分隊",
@@ -2609,6 +3043,12 @@
   "c72eb7d33e70ea8fba92ef4dd51f4ce2": {
     "time": "2026/12/17 12:12:54",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T12:14"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮崙東路",
     "units": "萬巒分隊",
@@ -2652,6 +3092,12 @@
   "9dfd79faff27cbbb171d3b8a479ea875": {
     "time": "2026/12/17 12:30:09",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T12:32"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣南州鄉信義路",
     "units": "南州分隊",
@@ -2687,6 +3133,12 @@
   "8c9f667c574af7ad91ea574381cb6197": {
     "time": "2026/12/17 12:29:51",
     "category": "火災",
+    "category_history": [
+      {
+        "category": "火災",
+        "timestamp": "2026-12-17T12:32"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣里港鄉河堤公園壘球場附近",
     "units": "里港分隊",
@@ -2726,6 +3178,12 @@
   "5bbf9ab230a0c3e6b03aa75ea4c5dfa4": {
     "time": "2026/12/17 12:59:20",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T13:00"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬丹鄉萬榮街",
     "units": "萬丹分隊",
@@ -2757,6 +3215,12 @@
   "28af11537abe7d6231c1e65e22f7fc32": {
     "time": "2026/12/17 13:00:35",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T13:01"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣內埔鄉自強路",
     "units": "內埔分隊",
@@ -2796,6 +3260,12 @@
   "e42aee8f37a25d3880309352f797824d": {
     "time": "2026/12/17 13:03:46",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T13:04"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市公正街",
     "units": "屏東分隊",
@@ -2831,6 +3301,12 @@
   "b8391161c42d4605de2e1b1ff58b7d1b": {
     "time": "2026/12/17 13:20:48",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T13:22"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣恆春鎮仁壽路",
     "units": "恆春分隊",
@@ -2866,6 +3342,12 @@
   "15a9d1a51936b78ad3c680ed55dc98a2": {
     "time": "2026/12/17 13:58:12",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T13:59"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣東港鎮共和街",
     "units": "東港分隊",
@@ -2905,6 +3387,12 @@
   "04a133738c4a9a543520f232eab3f42b": {
     "time": "2026/12/17 14:04:12",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T14:05"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣新園鄉鹽洲路41巷",
     "units": "新園分隊",
@@ -2940,6 +3428,12 @@
   "d1b17d555d677b68ee6ad09094a72fc2": {
     "time": "2026/12/17 14:05:43",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T14:07"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市興豐路",
     "units": "屏東分隊",
@@ -2975,6 +3469,12 @@
   "c89a782404f68e31ca49d6728d8cd18b": {
     "time": "2026/12/17 14:35:46",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T14:37"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市廣東路1500巷",
     "units": "屏東分隊",
@@ -3010,6 +3510,12 @@
   "a8ddf00e0a863dea2694b6af03d0e97d": {
     "time": "2026/12/17 14:50:58",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T14:52"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮惠民街",
     "units": "潮州分隊",
@@ -3045,6 +3551,12 @@
   "c064fa75635b091cd7e9b8771f8a051d": {
     "time": "2026/12/17 14:51:51",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T14:53"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣竹田鄉義和路53巷",
     "units": "竹田分隊",
@@ -3080,6 +3592,12 @@
   "2c1494c4a7e757fd8daa951a05fadee3": {
     "time": "2026/12/17 14:51:52",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T14:54"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市長安路",
     "units": "公館分隊",
@@ -3115,6 +3633,12 @@
   "5181984cecbe2f81e9321a4576c90cc0": {
     "time": "2026/12/17 14:55:55",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T14:57"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣九如鄉九龍路",
     "units": "九如分隊",
@@ -3150,6 +3674,12 @@
   "762287d3587aff645bd6ba8641082b27": {
     "time": "2026/12/17 15:07:42",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T15:09"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣恆春鎮恆公路",
     "units": "恆春分隊",
@@ -3181,6 +3711,12 @@
   "a05e7e3e658cea1a24cb50594f3cb9b3": {
     "time": "2026/12/17 15:08:26",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T15:10"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣鹽埔鄉大山街",
     "units": "鹽埔分隊",
@@ -3216,6 +3752,12 @@
   "a201dd3215196f0c03597a2f55aebf6d": {
     "time": "2026/12/17 15:15:24",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T15:16"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市民生路",
     "units": "麟洛分隊",
@@ -3251,6 +3793,12 @@
   "46b001288fb23b84d47c8751b568877c": {
     "time": "2026/12/17 15:15:51",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T15:17"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣內埔鄉崇文國中[屏東縣內埔鄉昭勝路",
     "units": "龍泉分隊",
@@ -3286,6 +3834,12 @@
   "f86a912af49d793b8554593d4313e5db": {
     "time": "2026/12/17 15:21:33",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T15:23"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣九如鄉三塊村三多路221巷",
     "units": "里港分隊",
@@ -3321,6 +3875,16 @@
   "89d8f280b5ca1a117fa456f6fc607337": {
     "time": "2026/12/17 15:24:46",
     "category": "其他",
+    "category_history": [
+      {
+        "category": "火災",
+        "timestamp": "2026-12-17T15:26"
+      },
+      {
+        "category": "其他",
+        "timestamp": "2026-12-17T15:45"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣長治鄉長治國中[屏東縣長治鄉中興路",
     "units": "長治分隊",
@@ -3347,19 +3911,17 @@
         "location": "屏東縣長治鄉長治國中[屏東縣長治鄉中興路",
         "timestamp": "2026-12-17T15:26"
       }
-    ],
-    "changes": [
-      {
-        "field": "category",
-        "old": "火災",
-        "new": "其他",
-        "timestamp": "2026-12-17T15:45"
-      }
     ]
   },
   "4fb5a2fd5b51054679582d41652da7e8": {
     "time": "2026/12/17 15:50:02",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T15:50"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣鹽埔鄉中正路",
     "units": "瑪家分隊",
@@ -3403,6 +3965,12 @@
   "0dc63f8bf1d35fa330c9eea92d571291": {
     "time": "2026/12/17 15:56:28",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T15:57"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣九如鄉九如路三段9巷",
     "units": "九如分隊",
@@ -3450,6 +4018,12 @@
   "e1dc236ce405d5369f936aefa5f86c36": {
     "time": "2026/12/17 16:05:28",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T16:06"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮光輪一巷",
     "units": "潮州分隊",
@@ -3485,6 +4059,12 @@
   "213e71c0e2700de984f692b9ea2ac5b1": {
     "time": "2026/12/17 16:13:19",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T16:14"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣高樹鄉東興村文昌路",
     "units": "高樹分隊",
@@ -3520,6 +4100,12 @@
   "860f4ac3fca210b87a89df842e930c6f": {
     "time": "2026/12/17 16:18:51",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T16:19"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣新埤鄉新建路",
     "units": "新埤分隊",
@@ -3559,6 +4145,12 @@
   "f195af7327fd3a363dd83a640f44e31f": {
     "time": "2026/12/17 16:38:06",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T16:39"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣來義鄉來義高中[屏東縣來義鄉中正路",
     "units": "來義分隊",
@@ -3606,6 +4198,12 @@
   "a2ffc60f7bb1f84bfdf900d325e84722": {
     "time": "2026/12/17 16:46:37",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T16:47"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市中正路",
     "units": "屏東分隊",
@@ -3637,6 +4235,12 @@
   "c0d3ba945f40f593574524455b949bb9": {
     "time": "2026/12/17 17:00:52",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T17:01"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮南京路",
     "units": "潮州分隊",
@@ -3676,6 +4280,12 @@
   "7d208ed7748bdd2f6e431706e2dc6b96": {
     "time": "2026/12/17 17:08:41",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T17:09"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市信義路",
     "units": "屏東分隊,高級救護隊",
@@ -3731,6 +4341,12 @@
   "8aad163f164c3f4b131fb0f2c18117ab": {
     "time": "2026/12/17 17:10:06",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T17:11"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣內埔鄉東寧村勝利路",
     "units": "內埔分隊",
@@ -3766,6 +4382,12 @@
   "00f6a03362f00023ad9d6783e6bb4e97": {
     "time": "2026/12/17 17:16:49",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T17:18"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市公成路",
     "units": "公館分隊",
@@ -3801,6 +4423,12 @@
   "65b77c1f1587bc5e9f5275186147c1d9": {
     "time": "2026/12/17 17:25:55",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T17:27"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣高樹鄉沿山公路",
     "units": "高樹分隊",
@@ -3836,6 +4464,12 @@
   "4d0ef63c01b2f3bc5e3133ca1b7fcbf3": {
     "time": "2026/12/17 17:26:49",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T17:28"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣高樹鄉增進巷",
     "units": "鹽埔分隊",
@@ -3871,6 +4505,12 @@
   "0f410db0e81b6ad984a4c76394a199ba": {
     "time": "2026/12/17 17:31:52",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T17:33"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣南州鄉天主教堂/代天府",
     "units": "南州分隊,崁頂分隊",
@@ -3906,6 +4546,12 @@
   "e1b75c55bab714ec664b5058837415a5": {
     "time": "2026/12/17 17:34:52",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T17:36"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市新興街3巷",
     "units": "麟洛分隊",
@@ -3941,6 +4587,12 @@
   "53d073447fbe34f2fa80f37b7bce639b": {
     "time": "2026/12/17 17:33:52",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T17:36"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣九如鄉中路",
     "units": "九如分隊",
@@ -3980,6 +4632,12 @@
   "e2a5ebf3aaa1a91111a0b4c3a5e81a09": {
     "time": "2026/12/17 17:42:42",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T17:44"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣東港鎮新興三街86巷",
     "units": "東港分隊",
@@ -4019,6 +4677,12 @@
   "93fae1e5a36184843495e772c2771961": {
     "time": "2026/12/17 18:01:48",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:03"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣三地門鄉中正路二段37巷",
     "units": "三地門分隊",
@@ -4058,6 +4722,12 @@
   "36383d3a3b166d3a767eb7a9b5456947": {
     "time": "2026/12/17 18:06:59",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:10"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣崁頂鄉中正路",
     "units": "崁頂分隊",
@@ -4105,6 +4775,12 @@
   "95e0ab76c0be75a16e8d3ef2939ac641": {
     "time": "2026/12/17 18:18:18",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:19"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市中山路137巷",
     "units": "屏東分隊",
@@ -4140,6 +4816,12 @@
   "ae37d74609fb8c81ba42de761cf4d05d": {
     "time": "2026/12/17 18:20:19",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:21"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣東港鎮興農路",
     "units": "東港分隊",
@@ -4179,6 +4861,12 @@
   "3cad62ec84c89aa0fcb3f348359614b6": {
     "time": "2026/12/17 18:21:00",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:22"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣車城鄉下城路",
     "units": "車城分隊",
@@ -4218,6 +4906,12 @@
   "f37f27d990071b9e63d75c14f8c70f04": {
     "time": "2026/12/17 18:23:27",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:24"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣長治鄉下厝街",
     "units": "長治分隊",
@@ -4269,6 +4963,12 @@
   "3ecb30ddf9a748f81a80d17013b727e8": {
     "time": "2026/12/17 18:33:29",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:34"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣竹田鄉中正路",
     "units": "竹田分隊",
@@ -4308,6 +5008,12 @@
   "b49c50c83f1bc20332f65e1455632e9c": {
     "time": "2026/12/17 18:40:14",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:41"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮三德路",
     "units": "潮州分隊",
@@ -4343,6 +5049,12 @@
   "0c4edf410c4fe10710c90a8be86fa0bf": {
     "time": "2026/12/17 18:39:54",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:41"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣林邊鄉中山路2巷",
     "units": "林邊分隊",
@@ -4378,6 +5090,12 @@
   "19a1e0a0e3510d4a36dec68b92b3995b": {
     "time": "2026/12/17 18:40:53",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:42"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市大將曰本料理[屏東縣屏東市信義路",
     "units": "高級救護隊",
@@ -4417,6 +5135,12 @@
   "c75bc11cd1c3f187894f6808b630ef4b": {
     "time": "2026/12/17 18:43:40",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:44"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣內埔鄉永興巷",
     "units": "內埔分隊",
@@ -4456,6 +5180,12 @@
   "27cf44c42ed11ccc73abd16fd56ea1cd": {
     "time": "2026/12/17 18:45:52",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:47"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣枋寮鄉保安路128巷",
     "units": "枋寮分隊",
@@ -4491,6 +5221,12 @@
   "c23f8e2a22ef713a3e84e9828213dec6": {
     "time": "2026/12/17 18:44:44",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:47"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣恆春鎮船帆路",
     "units": "墾丁分隊",
@@ -4526,6 +5262,12 @@
   "65f738bf80258cc1903646613da7f8f3": {
     "time": "2026/12/17 18:50:38",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:51"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣林邊鄉中林路",
     "units": "佳冬分隊",
@@ -4565,6 +5307,12 @@
   "565caf8e228745656bdbb60166e436c5": {
     "time": "2026/12/17 18:55:07",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T18:57"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市廣東路",
     "units": "公館分隊,屏東分隊,麟洛分隊",
@@ -4608,6 +5356,12 @@
   "2e217de6505cb404245d6ff05d603681": {
     "time": "2026/12/17 19:01:21",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T19:03"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣枋寮鄉建興路",
     "units": "佳冬分隊",
@@ -4643,6 +5397,12 @@
   "15255a7c2a3c4e9046b662442f3d46ce": {
     "time": "2026/12/17 19:29:58",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T19:33"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣新埤鄉透過電力座標(T4079,GD2300)轉換GIS座標",
     "units": "新埤分隊",
@@ -4682,6 +5442,12 @@
   "df5b23c45a7776170fa02a7d27b0e35a": {
     "time": "2026/12/17 19:36:27",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T19:38"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬巒鄉萬巒分隊",
     "units": "萬巒分隊",
@@ -4717,6 +5483,12 @@
   "f9f58366a6f9048aff8b08348c146319": {
     "time": "2026/12/17 19:41:53",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T19:42"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣南州鄉仁里路",
     "units": "南州分隊",
@@ -4756,6 +5528,12 @@
   "e710ca4ac65d4bb5846a7d003d14b373": {
     "time": "2026/12/17 19:40:02",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T19:42"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣潮州鎮光春路",
     "units": "潮州分隊",
@@ -4791,6 +5569,16 @@
   "5cea7e5058556965fc2f6a928f3091cb": {
     "time": "2026/12/17 18:27:37",
     "category": "其他",
+    "category_history": [
+      {
+        "category": "火災",
+        "timestamp": "2026-12-17T18:28"
+      },
+      {
+        "category": "其他",
+        "timestamp": "2026-12-17T19:55"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬巒鄉分隊前公墓",
     "units": "萬巒分隊",
@@ -4817,19 +5605,17 @@
         "location": "屏東縣萬巒鄉分隊前公墓",
         "timestamp": "2026-12-17T18:28"
       }
-    ],
-    "changes": [
-      {
-        "field": "category",
-        "old": "火災",
-        "new": "其他",
-        "timestamp": "2026-12-17T19:55"
-      }
     ]
   },
   "3216c877b8ac1651c32e5e8a0b5460f9": {
     "time": "2026/12/17 20:19:01",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T20:20"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市民族路",
     "units": "屏東分隊",
@@ -4861,6 +5647,12 @@
   "83dd444fd7b74a6f26a182cf486a36f4": {
     "time": "2026/12/17 20:39:21",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T20:40"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市永大路",
     "units": "公館分隊",
@@ -4892,6 +5684,12 @@
   "fd8a508bf4c191f4ea6a9055d0752d3d": {
     "time": "2026/12/17 20:42:21",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T20:43"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣高樹鄉大山路",
     "units": "高樹分隊",
@@ -4935,6 +5733,12 @@
   "792ab7f9a93d869dec82ef485b3b999f": {
     "time": "2026/12/17 21:00:26",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T21:01"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市棒球路",
     "units": "公館分隊,麟洛分隊",
@@ -4978,6 +5782,12 @@
   "0778cad0fdb0db0bdb311ce576caa49d": {
     "time": "2026/12/17 21:17:03",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T21:18"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市延平一路",
     "units": "屏東分隊",
@@ -5013,6 +5823,12 @@
   "28705e3c0a2ce1b1ce8753dc5f77c8c4": {
     "time": "2026/12/17 21:33:22",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T21:35"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣東港鎮興東路",
     "units": "東港分隊",
@@ -5048,6 +5864,12 @@
   "c63188008cd0baf455994c953554699b": {
     "time": "2026/12/17 21:39:16",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T21:40"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬巒鄉東山路",
     "units": "萬巒分隊",
@@ -5083,6 +5905,12 @@
   "a8cef45d07b12baefbeca0663d9fe7d9": {
     "time": "2026/12/17 21:53:28",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T21:56"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市",
     "units": "屏東分隊",
@@ -5130,6 +5958,12 @@
   "0af9345e7f15627ff1b800b4af8c5ffa": {
     "time": "2026/12/17 22:19:44",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T22:20"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣屏東市昆明街",
     "units": "高級救護隊",
@@ -5181,6 +6015,12 @@
   "d2573bef6ca8061d2b0aa653c606c163": {
     "time": "2026/12/17 22:33:02",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T22:34"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣萬丹鄉寶田路",
     "units": "萬丹分隊",
@@ -5216,6 +6056,12 @@
   "a6e3461cf622b34545813230210e8f43": {
     "time": "2026/12/17 22:46:13",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T22:47"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣新園鄉港崗路",
     "units": "新園分隊",
@@ -5255,6 +6101,12 @@
   "d1ba54c1a249557fd32dc36089edeaa8": {
     "time": "2026/12/17 23:13:16",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T23:14"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣內埔鄉新生路",
     "units": "內埔分隊",
@@ -5290,6 +6142,12 @@
   "fbf677416c60d494a271542173433fd4": {
     "time": "2026/12/17 23:28:46",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T23:30"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣恆春鎮墾丁路",
     "units": "墾丁分隊",
@@ -5325,6 +6183,12 @@
   "74fed5a1d955207640a68d4b5e57bd6d": {
     "time": "2026/12/17 23:47:42",
     "category": "緊急救護",
+    "category_history": [
+      {
+        "category": "緊急救護",
+        "timestamp": "2026-12-17T23:49"
+      }
+    ],
     "sub_category": "",
     "location": "屏東縣內埔鄉透過經緯度轉換GIS座標(22.6526,120.5728)(120.5728,22.6526)",
     "units": "龍泉分隊",
